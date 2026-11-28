@@ -1,0 +1,975 @@
+'hyperframes validate' is deprecated and will be removed in a future release. Use 'hyperframes check' instead.
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (NVIDIA)" renderer="ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "contrast": [
+    {
+      "time": 28.873,
+      "selector": "span",
+      "text": "01 · 起步成本",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span",
+      "text": "CartBase / 项目讲解",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 28.873,
+      "selector": "h1",
+      "text": "还没验证需求，就先交月费？",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "div.lead",
+      "text": "先把小生意跑起来，再随需求投入",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span.point-num",
+      "text": "01",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span",
+      "text": "软件采用 MIT 开源许可",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span.point-num",
+      "text": "02",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span",
+      "text": "CartBase 不收平台订阅费",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span.point-num",
+      "text": "03",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span",
+      "text": "在云资源免费额度内起步",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "div.note",
+      "text": "域名、支付渠道、邮件及超额资源等成本仍需自行承担。",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "div.cost-label",
+      "text": "CartBase 平台订阅费",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "div.big-number",
+      "text": "¥0",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "div.cost-foot",
+      "text": "软件免费开源云资源在免费额度内可起步",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span",
+      "text": "让开店的第一步，轻一点。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "span",
+      "text": "02 / 15",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 28.873,
+      "selector": "#caption-8",
+      "text": "可以减少托管方面的支出。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span",
+      "text": "04 · 店铺装修",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span",
+      "text": "CartBase / 项目讲解",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 86.618,
+      "selector": "h1",
+      "text": "想做自己的风格，不必从零写。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 86.618,
+      "selector": "div.lead",
+      "text": "8 套内置主题 + 可视化页面编辑",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span.point-num",
+      "text": "01",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span",
+      "text": "调整模块与页面内容",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span.point-num",
+      "text": "02",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span",
+      "text": "保存草稿、预览再发布",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span.point-num",
+      "text": "03",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span",
+      "text": "支持历史版本恢复",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span",
+      "text": "CartBase · 真实界面截图 / 演示数据",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span",
+      "text": "让开店的第一步，轻一点。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 86.618,
+      "selector": "span",
+      "text": "05 / 15",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 86.618,
+      "selector": "#caption-23",
+      "text": "并提供可视化页面编辑器。你可以调整模块、修改内容，",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "交易细节",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "CartBase / 项目讲解",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "h1",
+      "text": "结账时，重新核对关键数据。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "div.lead",
+      "text": "把容易出错的环节放在服务端处理",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span.point-num",
+      "text": "01",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "重新校验价格、库存与优惠",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span.point-num",
+      "text": "02",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "下单时预占库存",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span.point-num",
+      "text": "03",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "校验支付通知，处理重复回调",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "div.note",
+      "text": "设计与测试提供基础保障；上线前仍需验证自己的配置与完整交易链路。",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "1",
+      "ratio": 5.75,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "b",
+      "text": "核对订单",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "small",
+      "text": "价格 / 库存 / 优惠",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "2",
+      "ratio": 5.75,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "b",
+      "text": "预占库存",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "small",
+      "text": "避免库存不足仍下单",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "3",
+      "ratio": 5.75,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "b",
+      "text": "校验付款",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "small",
+      "text": "签名 / 金额 / 币种",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "让开店的第一步，轻一点。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "span",
+      "text": "08 / 15",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 144.364,
+      "selector": "#caption-40",
+      "text": "支付通知也会检查签名、金额和币种，处理重复回调。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span",
+      "text": "09 · 重复操作",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span",
+      "text": "CartBase / 项目讲解",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 202.11,
+      "selector": "h1",
+      "text": "能交给工具的，不必反复点。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "div.lead",
+      "text": "为脚本和 AI 助手提供管理 CLI",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span.point-num",
+      "text": "01",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span",
+      "text": "查询商品与订单",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span.point-num",
+      "text": "02",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span",
+      "text": "准备商品、页面和优惠内容",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span.point-num",
+      "text": "03",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span",
+      "text": "限定 API Key 权限，写入前先预演",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "div.note",
+      "text": "需要配置授权；命令具备操作能力，不代表自动生成内容或自主运营。",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "div.terminal-head",
+      "text": "CartBase CLI 已授权的管理操作",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 202.11,
+      "selector": "div.terminal-body",
+      "text": "$ pnpm cartbase  products list --json读取商品，交给脚本处理$ ",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span.prompt",
+      "text": "$",
+      "ratio": 7.67,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(240,201,121)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span.terminal-comment",
+      "text": "读取商品，交给脚本处理",
+      "ratio": 7.9,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(192,216,182)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span.prompt",
+      "text": "$",
+      "ratio": 7.67,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(240,201,121)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span.terminal-comment",
+      "text": "先发现命令与所需权限",
+      "ratio": 7.9,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(192,216,182)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span",
+      "text": "让开店的第一步，轻一点。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "span",
+      "text": "11 / 15",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 202.11,
+      "selector": "#caption-57",
+      "text": "可以在授权范围内查询商品、管理内容和处理订单。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "开始使用",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "CartBase / 项目讲解",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 259.855,
+      "selector": "h1",
+      "text": "先看看，再把自己的店搭起来。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "div.lead",
+      "text": "体验 Demo → 阅读文档 → 部署到自己的账户",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span.point-num",
+      "text": "01",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "仓库首页：在线 Demo 与文档入口",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span.point-num",
+      "text": "02",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "Deploy to Cloudflare：创建基础资源",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span.point-num",
+      "text": "03",
+      "ratio": 9.81,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(229,233,223)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "初始化管理员，再配置商品与支付",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "1",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "b",
+      "text": "体验 Demo",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "small",
+      "text": "先看看顾客眼中的商店",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "2",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "b",
+      "text": "阅读部署文档",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "small",
+      "text": "了解配置与当前边界",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "3",
+      "ratio": 6.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(40,99,70)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "b",
+      "text": "部署与验证",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "small",
+      "text": "配置自己的商品和支付",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "让开店的第一步，轻一点。",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "span",
+      "text": "14 / 15",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(23,61,43)",
+      "bg": "rgb(244,241,232)"
+    },
+    {
+      "time": 259.855,
+      "selector": "#caption-71",
+      "text": "再阅读部署文档。你可以选择一键部署，",
+      "ratio": 10.69,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(244,241,232)",
+      "bg": "rgb(23,61,43)"
+    }
+  ],
+  "contrastFailures": 0,
+  "_meta": {
+    "version": "0.9.101",
+    "updateAvailable": false,
+    "deprecated": true
+  }
+}

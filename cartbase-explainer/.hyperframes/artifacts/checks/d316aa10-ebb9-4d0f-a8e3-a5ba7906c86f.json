@@ -1,0 +1,3632 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "G:\\cocos\\cartbase\\cartbase-explainer\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 2,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 273.226,
+        "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 88,
+          "top": 55,
+          "right": 188,
+          "bottom": 85,
+          "width": 100,
+          "height": 30
+        },
+        "containerSelector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "text": "开始使用",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 88,
+          "y": 55,
+          "width": 100,
+          "height": 30
+        },
+        "firstSeen": 273.226,
+        "lastSeen": 273.226,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          273.226
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 273.226,
+        "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1590.27,
+          "top": 55,
+          "right": 1832,
+          "bottom": 85,
+          "width": 241.73,
+          "height": 30
+        },
+        "containerSelector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+        "text": "CartBase / 项目讲解",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1590.27,
+          "y": 55,
+          "width": 241.73,
+          "height": 30
+        },
+        "firstSeen": 273.226,
+        "lastSeen": 273.226,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          273.226
+        ]
+      }
+    ],
+    "duration": 288.728,
+    "samples": [
+      16.04,
+      48.121,
+      80.202,
+      112.283,
+      144.364,
+      176.445,
+      208.526,
+      240.607,
+      272.688
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      16.04,
+      80.202,
+      144.364,
+      208.526,
+      272.688
+    ],
+    "checked": 93,
+    "passed": 93
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 26,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"你想开一个小网店，却发现商品还没卖出去，\" (12 words) is on screen 2.92 s (±0.02 s), under its 3.07 s floor: hold it about 0.5 s + 0.3 s a word (4.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "你想开一个小网店，却发现商品还没卖出去，",
+        "selector": "#caption-0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 580,
+          "y": 976.7,
+          "width": 760,
+          "height": 50
+        },
+        "time": 0.301,
+        "words": 12,
+        "seconds": 2.922,
+        "floorSeconds": 3.075,
+        "measured": [
+          {
+            "time": 0,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.482,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 0.964,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 1.446,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 1.928,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 2.41,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 2.892,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 3.374,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.856,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.338,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"就是想让独立开发者和小商家，多一种轻装起步的选择。\" (16 words) is on screen 3.61 s (±0.02 s), under its 3.97 s floor: hold it about 0.5 s + 0.3 s a word (5.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "就是想让独立开发者和小商家，多一种轻装起步的选择。",
+        "selector": "#caption-2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 485,
+          "y": 976.7,
+          "width": 950,
+          "height": 50
+        },
+        "time": 7.441,
+        "words": 16,
+        "seconds": 3.615,
+        "floorSeconds": 3.975,
+        "measured": [
+          {
+            "time": 6.266,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.748,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.23,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.712,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 8.194,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 8.676,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 9.158,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 9.64,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 10.122,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 10.604,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 11.086,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.568,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.05,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"系统本身不收平台订阅费，\" (7 words) is on screen 1.78 s (±0.02 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "系统本身不收平台订阅费，",
+        "selector": "#caption-6",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 732,
+          "y": 976.7,
+          "width": 456,
+          "height": 50
+        },
+        "time": 22.203,
+        "words": 7,
+        "seconds": 1.777,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 21.209,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.691,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.173,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.655,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 23.137,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 23.619,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 24.101,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.065,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"可以减少托管方面的支出。\" (6 words) is on screen 1.66 s (±0.02 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "可以减少托管方面的支出。",
+        "selector": "#caption-8",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 732,
+          "y": 976.7,
+          "width": 456,
+          "height": 50
+        },
+        "time": 27.957,
+        "words": 6,
+        "seconds": 1.657,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 26.511,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.993,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.475,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.957,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 28.439,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 28.921,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 29.403,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 29.885,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.367,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.849,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"仍然要单独考虑。\" (4 words) is on screen 1.17 s (±0.02 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "仍然要单独考虑。",
+        "selector": "#caption-10",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 808,
+          "y": 976.7,
+          "width": 304,
+          "height": 50
+        },
+        "time": 33.681,
+        "words": 4,
+        "seconds": 1.175,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 32.295,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.777,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.259,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 33.741,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 34.223,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 34.705,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 35.187,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.669,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.151,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"也可以管理自己的数据和域名。这让你拥有更多主动权。\" (15 words) is on screen 3.65 s (±0.02 s), under its 3.75 s floor: hold it about 0.5 s + 0.3 s a word (5.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "也可以管理自己的数据和域名。这让你拥有更多主动权。",
+        "selector": "#caption-19",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 485,
+          "y": 976.7,
+          "width": 950,
+          "height": 50
+        },
+        "time": 67.693,
+        "words": 15,
+        "seconds": 3.645,
+        "floorSeconds": 3.75,
+        "measured": [
+          {
+            "time": 66.518,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 67,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 67.482,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 67.964,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 68.446,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 68.928,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 69.41,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 69.892,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 70.374,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 70.856,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 71.338,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 71.82,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 72.303,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 196 text elements stay under it for 0.5 s or more, the smallest \"CartBase · 真实界面截图 / 演示数据\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "CartBase · 真实界面截图 / 演示数据",
+        "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 876,
+          "y": 195.59,
+          "width": 272.66,
+          "height": 22
+        },
+        "time": 78.569,
+        "times": [
+          0.482,
+          0.482,
+          0.964,
+          0.964,
+          0.964,
+          1.446,
+          1.446,
+          1.446,
+          1.446,
+          1.928,
+          1.928,
+          16.389,
+          16.389,
+          16.871,
+          16.871,
+          16.871,
+          16.871,
+          16.871,
+          17.353,
+          17.353,
+          17.353,
+          17.835,
+          17.835,
+          36.151,
+          36.151,
+          36.633,
+          36.633,
+          36.633,
+          36.633,
+          36.633,
+          37.115,
+          37.115,
+          37.115,
+          37.115,
+          37.115,
+          37.597,
+          37.597,
+          37.597,
+          57.842,
+          57.842,
+          57.842,
+          57.842,
+          57.842,
+          58.324,
+          58.324,
+          58.324,
+          58.324,
+          58.324,
+          58.806,
+          59.288,
+          59.288,
+          77.605,
+          77.605,
+          77.605,
+          78.087,
+          78.087,
+          78.087,
+          78.087,
+          78.087,
+          78.087,
+          78.569,
+          78.569,
+          78.569,
+          97.367,
+          97.367,
+          97.367,
+          97.849,
+          97.849,
+          97.849,
+          97.849,
+          97.849,
+          97.849,
+          98.331,
+          98.331,
+          98.331,
+          116.166,
+          116.166,
+          116.648,
+          116.648,
+          116.648,
+          117.13,
+          117.13,
+          117.13,
+          117.13,
+          117.13,
+          117.13,
+          117.13,
+          117.612,
+          135.447,
+          135.447,
+          135.447,
+          135.929,
+          135.929,
+          135.929,
+          135.929,
+          135.929,
+          135.929,
+          136.411,
+          136.411,
+          136.411,
+          136.411,
+          136.893,
+          136.893,
+          155.209,
+          155.209,
+          155.209,
+          155.691,
+          155.691,
+          155.691,
+          155.691,
+          155.691,
+          155.691,
+          156.173,
+          156.173,
+          156.173,
+          174.49,
+          174.49,
+          174.972,
+          174.972,
+          174.972,
+          175.454,
+          175.454,
+          175.454,
+          175.454,
+          175.454,
+          175.454,
+          175.454,
+          175.936,
+          195.217,
+          195.217,
+          195.699,
+          195.699,
+          195.699,
+          196.181,
+          196.181,
+          196.181,
+          196.181,
+          196.181,
+          196.181,
+          196.181,
+          196.181,
+          196.181,
+          196.181,
+          196.181,
+          215.461,
+          215.461,
+          215.461,
+          215.943,
+          215.943,
+          215.943,
+          215.943,
+          215.943,
+          215.943,
+          216.425,
+          216.425,
+          216.425,
+          216.425,
+          216.908,
+          216.908,
+          234.742,
+          234.742,
+          234.742,
+          234.742,
+          234.742,
+          235.224,
+          235.224,
+          235.224,
+          235.224,
+          235.224,
+          236.188,
+          236.188,
+          254.505,
+          254.505,
+          254.505,
+          254.987,
+          254.987,
+          254.987,
+          254.987,
+          254.987,
+          254.987,
+          254.987,
+          255.469,
+          255.469,
+          255.469,
+          255.469,
+          273.303,
+          273.303,
+          273.785,
+          273.785,
+          273.785,
+          274.267,
+          274.267,
+          274.267,
+          274.267,
+          274.75,
+          274.75
+        ],
+        "fontPx": 17,
+        "floorPx": 28,
+        "seconds": 18.798,
+        "elements": [
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CartBase · 真实界面截图 / 演示数据",
+            "fontPx": 17,
+            "time": 78.569,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CartBase · 真实界面截图 / 演示数据",
+            "fontPx": 17,
+            "time": 98.331,
+            "seconds": 17.835
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CartBase · 真实界面截图 / 演示数据",
+            "fontPx": 17,
+            "time": 117.612,
+            "seconds": 17.835
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CartBase · 真实界面截图 / 演示数据",
+            "fontPx": 17,
+            "time": 156.173,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CartBase · 真实界面截图 / 演示数据",
+            "fontPx": 17,
+            "time": 175.936,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 19.75,
+            "time": 117.13,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "07 / 15",
+            "fontPx": 19.75,
+            "time": 117.13,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 19.76,
+            "time": 175.454,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "10 / 15",
+            "fontPx": 19.76,
+            "time": 175.454,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 19.89,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "11 / 15",
+            "fontPx": 19.89,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 19.98,
+            "time": 37.597,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "03 / 15",
+            "fontPx": 19.98,
+            "time": 37.597,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 1.928,
+            "seconds": 14.461
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "01 / 15",
+            "fontPx": 20,
+            "time": 1.928,
+            "seconds": 14.461
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 17.835,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "02 / 15",
+            "fontPx": 20,
+            "time": 17.835,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 59.288,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "04 / 15",
+            "fontPx": 20,
+            "time": 59.288,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 78.569,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "05 / 15",
+            "fontPx": 20,
+            "time": 78.569,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 98.331,
+            "seconds": 17.835
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "06 / 15",
+            "fontPx": 20,
+            "time": 98.331,
+            "seconds": 17.835
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 136.893,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "08 / 15",
+            "fontPx": 20,
+            "time": 136.893,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 156.173,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "09 / 15",
+            "fontPx": 20,
+            "time": 156.173,
+            "seconds": 18.317
+          },
+          {
+            "selector": "div.terminal-head > span:nth-of-type(1)",
+            "text": "已授权的管理操作",
+            "fontPx": 20,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 216.908,
+            "seconds": 17.352
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "12 / 15",
+            "fontPx": 20,
+            "time": 216.908,
+            "seconds": 17.352
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 236.188,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "13 / 15",
+            "fontPx": 20,
+            "time": 236.188,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 255.469,
+            "seconds": 17.834
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "14 / 15",
+            "fontPx": 20,
+            "time": 255.469,
+            "seconds": 17.834
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "让开店的第一步，轻一点。",
+            "fontPx": 20,
+            "time": 274.75,
+            "seconds": 13.978
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "15 / 15",
+            "fontPx": 20,
+            "time": 274.75,
+            "seconds": 13.978
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "域名、支付渠道、邮件及超额资源等成本仍需自行承担。",
+            "fontPx": 21,
+            "time": 17.353,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "无需维护 VPS；应用更新、权限、数据导出与恢复安排仍需负责。",
+            "fontPx": 21,
+            "time": 37.115,
+            "seconds": 20.245
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "仍依赖 Cloudflare 的运行环境；跨平台迁移需要适配。",
+            "fontPx": 21,
+            "time": 58.324,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "人工支付、Stripe Checkout、PayPal Orders v2；需自行配置渠道。",
+            "fontPx": 21,
+            "time": 117.13,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "设计与测试提供基础保障；上线前仍需验证自己的配置与完整交易链路。",
+            "fontPx": 21,
+            "time": 136.411,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "改善可读取与展示的基础条件，不保证排名、流量或成交。",
+            "fontPx": 21,
+            "time": 175.454,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "需要配置授权；命令具备操作能力，不代表自动生成内容或自主运营。",
+            "fontPx": 21,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "大型复杂业务、完全托管需求、更多本地支付与物流集成，需要另行评估。",
+            "fontPx": 21,
+            "time": 216.425,
+            "seconds": 17.835
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "当前没有公共插件市场；免费额度共享且有限，以云平台规则为准。",
+            "fontPx": 21,
+            "time": 235.224,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.76,
+            "time": 16.871,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.76,
+            "time": 36.633,
+            "seconds": 20.727
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.87,
+            "time": 78.087,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.87,
+            "time": 155.691,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.93,
+            "time": 215.943,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.94,
+            "time": 97.849,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.95,
+            "time": 135.929,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.95,
+            "time": 254.987,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.98,
+            "time": 235.224,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 21.99,
+            "time": 58.324,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 0.964,
+            "seconds": 15.425
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 1.446,
+            "seconds": 14.943
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 22,
+            "time": 1.446,
+            "seconds": 14.943
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 16.871,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 17.353,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 36.633,
+            "seconds": 20.727
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 37.115,
+            "seconds": 20.245
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 57.842,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 58.324,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 78.087,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 78.087,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 97.849,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 97.849,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 116.648,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 117.13,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 22,
+            "time": 117.13,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 135.929,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 135.929,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 155.691,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 155.691,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 174.972,
+            "seconds": 20.245
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 175.454,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 22,
+            "time": 175.454,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 195.699,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 22,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 215.943,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 215.943,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 234.742,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 235.224,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 254.987,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 254.987,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01",
+            "fontPx": 22,
+            "time": 273.785,
+            "seconds": 14.943
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "02",
+            "fontPx": 22,
+            "time": 274.267,
+            "seconds": 14.461
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "03",
+            "fontPx": 22,
+            "time": 274.267,
+            "seconds": 14.461
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "从一个问题开始",
+            "fontPx": 23,
+            "time": 0.482,
+            "seconds": 15.907
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 0.482,
+            "seconds": 15.907
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "01 · 起步成本",
+            "fontPx": 23,
+            "time": 16.389,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 16.389,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "02 · 维护负担",
+            "fontPx": 23,
+            "time": 36.151,
+            "seconds": 21.209
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 36.151,
+            "seconds": 21.209
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "03 · 数据控制",
+            "fontPx": 23,
+            "time": 57.842,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 57.842,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "04 · 店铺装修",
+            "fontPx": 23,
+            "time": 77.605,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 77.605,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "05 · 商品管理",
+            "fontPx": 23,
+            "time": 97.367,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 97.367,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "06 · 完成交易",
+            "fontPx": 23,
+            "time": 116.166,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 116.166,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "交易细节",
+            "fontPx": 23,
+            "time": 135.447,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 135.447,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "07 · 日常履约",
+            "fontPx": 23,
+            "time": 155.209,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 155.209,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "08 · 搜索展示",
+            "fontPx": 23,
+            "time": 174.49,
+            "seconds": 20.727
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 174.49,
+            "seconds": 20.727
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "09 · 重复操作",
+            "fontPx": 23,
+            "time": 195.217,
+            "seconds": 20.244
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 195.217,
+            "seconds": 20.244
+          },
+          {
+            "selector": "div.terminal-body > span:nth-of-type(2)",
+            "text": "读取商品，交给脚本处理",
+            "fontPx": 23,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "div.terminal-body > span:nth-of-type(4)",
+            "text": "先发现命令与所需权限",
+            "fontPx": 23,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "选择之前",
+            "fontPx": 23,
+            "time": 215.461,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 215.461,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "当前状态",
+            "fontPx": 23,
+            "time": 234.742,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 234.742,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "开始使用",
+            "fontPx": 23,
+            "time": 254.505,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 254.505,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CartBase",
+            "fontPx": 23,
+            "time": 273.303,
+            "seconds": 15.425
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "CartBase / 项目讲解",
+            "fontPx": 23,
+            "time": 273.303,
+            "seconds": 15.425
+          },
+          {
+            "selector": "div.architecture > div:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "商品与订单",
+            "fontPx": 23.91,
+            "time": 37.115,
+            "seconds": 20.245
+          },
+          {
+            "selector": "div.architecture > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "商店逻辑",
+            "fontPx": 24,
+            "time": 37.115,
+            "seconds": 20.245
+          },
+          {
+            "selector": "div.architecture > div:nth-of-type(3) > small:nth-of-type(1)",
+            "text": "商品图片",
+            "fontPx": 24,
+            "time": 37.597,
+            "seconds": 19.763
+          },
+          {
+            "selector": "div.owner-label",
+            "text": "YOUR STORE",
+            "fontPx": 24,
+            "time": 58.806,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "在云资源免费额度内起步",
+            "fontPx": 24.73,
+            "time": 16.871,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "R2：按需存放商品图片",
+            "fontPx": 24.73,
+            "time": 36.633,
+            "seconds": 20.727
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "支持历史版本恢复",
+            "fontPx": 24.85,
+            "time": 78.087,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "处理商品退货与库存回补",
+            "fontPx": 24.86,
+            "time": 155.691,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "需要定制交付的小团队",
+            "fontPx": 24.92,
+            "time": 215.943,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "价格、状态与库存管理",
+            "fontPx": 24.93,
+            "time": 97.849,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "校验支付通知，处理重复回调",
+            "fontPx": 24.94,
+            "time": 135.929,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "初始化管理员，再配置商品与支付",
+            "fontPx": 24.95,
+            "time": 254.987,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "真实邮件发送：仍待接入验证",
+            "fontPx": 24.98,
+            "time": 235.224,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "域名：按自己的品牌配置",
+            "fontPx": 24.99,
+            "time": 58.324,
+            "seconds": 19.281
+          },
+          {
+            "selector": "div.transaction > div:nth-of-type(2) > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "避免库存不足仍下单",
+            "fontPx": 24.99,
+            "time": 136.411,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "免费开源的电商系统",
+            "fontPx": 25,
+            "time": 0.964,
+            "seconds": 15.425
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "部署在自己的 Cloudflare 账户",
+            "fontPx": 25,
+            "time": 1.446,
+            "seconds": 14.943
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "从商品到订单的完整起点",
+            "fontPx": 25,
+            "time": 1.446,
+            "seconds": 14.943
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "软件采用 MIT 开源许可",
+            "fontPx": 25,
+            "time": 16.871,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "CartBase 不收平台订阅费",
+            "fontPx": 25,
+            "time": 17.353,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Worker：运行商店逻辑",
+            "fontPx": 25,
+            "time": 36.633,
+            "seconds": 20.727
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "D1：托管商品与订单数据",
+            "fontPx": 25,
+            "time": 37.115,
+            "seconds": 20.245
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "代码：可阅读、修改和扩展",
+            "fontPx": 25,
+            "time": 57.842,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "数据：存放在自己的云账户",
+            "fontPx": 25,
+            "time": 58.324,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "调整模块与页面内容",
+            "fontPx": 25,
+            "time": 78.087,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "保存草稿、预览再发布",
+            "fontPx": 25,
+            "time": 78.087,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "商品、分类与规格变体",
+            "fontPx": 25,
+            "time": 97.849,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "商品图片上传与排序",
+            "fontPx": 25,
+            "time": 97.849,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "商品浏览 → 购物车",
+            "fontPx": 25,
+            "time": 116.648,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "收货地址 → 运费与税费",
+            "fontPx": 25,
+            "time": 117.13,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "支付流程 → 订单管理",
+            "fontPx": 25,
+            "time": 117.13,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "重新校验价格、库存与优惠",
+            "fontPx": 25,
+            "time": 135.929,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "下单时预占库存",
+            "fontPx": 25,
+            "time": 135.929,
+            "seconds": 19.28
+          },
+          {
+            "selector": "div.transaction > div:nth-of-type(1) > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "价格 / 库存 / 优惠",
+            "fontPx": 25,
+            "time": 136.411,
+            "seconds": 18.798
+          },
+          {
+            "selector": "div.transaction > div:nth-of-type(3) > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "签名 / 金额 / 币种",
+            "fontPx": 25,
+            "time": 136.411,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "查看付款与履约状态",
+            "fontPx": 25,
+            "time": 155.691,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "录入承运商和物流单号",
+            "fontPx": 25,
+            "time": 155.691,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "商品正文直接输出 HTML",
+            "fontPx": 25,
+            "time": 174.972,
+            "seconds": 20.245
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "站点地图与规范网址",
+            "fontPx": 25,
+            "time": 175.454,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "商品结构化数据与分享卡片",
+            "fontPx": 25,
+            "time": 175.454,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "查询商品与订单",
+            "fontPx": 25,
+            "time": 195.699,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "准备商品、页面和优惠内容",
+            "fontPx": 25,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "限定 API Key 权限，写入前先预演",
+            "fontPx": 25,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "div.terminal-head",
+            "text": "CartBase CLI",
+            "fontPx": 25,
+            "time": 196.181,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "想试水独立站的小商家",
+            "fontPx": 25,
+            "time": 215.943,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "愿意自己部署的独立开发者",
+            "fontPx": 25,
+            "time": 215.943,
+            "seconds": 18.317
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Stripe Sandbox：仓库记录已验证",
+            "fontPx": 25,
+            "time": 234.742,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "PayPal Sandbox：仍待补充验证",
+            "fontPx": 25,
+            "time": 235.224,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "仓库首页：在线 Demo 与文档入口",
+            "fontPx": 25,
+            "time": 254.987,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "Deploy to Cloudflare：创建基础资源",
+            "fontPx": 25,
+            "time": 254.987,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "体验、使用、提问题",
+            "fontPx": 25,
+            "time": 273.785,
+            "seconds": 14.943
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "帮助完善文档与代码",
+            "fontPx": 25,
+            "time": 274.267,
+            "seconds": 14.461
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "分享给正需要它的人",
+            "fontPx": 25,
+            "time": 274.267,
+            "seconds": 14.461
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > small:nth-of-type(1)",
+            "text": "配置自己的商品和支付",
+            "fontPx": 25.98,
+            "time": 255.469,
+            "seconds": 17.834
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "先看看顾客眼中的商店",
+            "fontPx": 26,
+            "time": 254.987,
+            "seconds": 18.316
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "了解配置与当前边界",
+            "fontPx": 26,
+            "time": 255.469,
+            "seconds": 17.834
+          },
+          {
+            "selector": "#scene-4 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "8 套内置主题 + 可视化页面编辑",
+            "fontPx": 26.66,
+            "time": 77.605,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-8 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "把售后的处理路径也考虑进去",
+            "fontPx": 26.66,
+            "time": 155.209,
+            "seconds": 19.281
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "从小规模、可管理的需求开始",
+            "fontPx": 26.75,
+            "time": 215.461,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-5 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "让商品资料和库存集中管理",
+            "fontPx": 26.83,
+            "time": 97.367,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-7 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "把容易出错的环节放在服务端处理",
+            "fontPx": 26.86,
+            "time": 135.447,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-13 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "体验 Demo → 阅读文档 → 部署到自己的账户",
+            "fontPx": 26.87,
+            "time": 254.505,
+            "seconds": 18.798
+          },
+          {
+            "selector": "#scene-12 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "v0.5.2 · 持续完善中的开源项目",
+            "fontPx": 26.95,
+            "time": 234.742,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-3 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "独立部署到你自己的账户",
+            "fontPx": 26.96,
+            "time": 57.842,
+            "seconds": 19.763
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "用熟悉的方式掌握自己的店",
+            "fontPx": 26.96,
+            "time": 216.425,
+            "seconds": 17.835
+          },
+          {
+            "selector": "#scene-0 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "CartBase · 为小生意多留一种选择",
+            "fontPx": 26.99,
+            "time": 0.964,
+            "seconds": 15.425
+          },
+          {
+            "selector": "#scene-6 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "从浏览商品，走到提交订单",
+            "fontPx": 26.99,
+            "time": 116.648,
+            "seconds": 18.799
+          },
+          {
+            "selector": "#scene-9 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "服务端渲染 + 内置 SEO 基础",
+            "fontPx": 26.99,
+            "time": 174.972,
+            "seconds": 20.245
+          },
+          {
+            "selector": "#scene-10 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "为脚本和 AI 助手提供管理 CLI",
+            "fontPx": 26.99,
+            "time": 195.699,
+            "seconds": 19.762
+          },
+          {
+            "selector": "#scene-14 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "把更多时间，留给商品和顾客。",
+            "fontPx": 26.99,
+            "time": 273.785,
+            "seconds": 14.943
+          },
+          {
+            "selector": "#scene-1 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "先把小生意跑起来，再随需求投入",
+            "fontPx": 27,
+            "time": 16.871,
+            "seconds": 19.28
+          },
+          {
+            "selector": "#scene-2 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "把基础设施简化为一套托管组合",
+            "fontPx": 27,
+            "time": 36.633,
+            "seconds": 20.727
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "先验证一门小生意",
+            "fontPx": 27,
+            "time": 216.425,
+            "seconds": 17.835
+          },
+          {
+            "selector": "#scene-11 > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "根据项目需要定制与交付",
+            "fontPx": 27,
+            "time": 216.425,
+            "seconds": 17.835
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"CartBase内置八套结构不同的主题，\" (9 words) is on screen 2.35 s (±0.02 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.",
+        "text": "CartBase内置八套结构不同的主题，",
+        "selector": "#caption-22",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 652.45,
+          "y": 976.7,
+          "width": 615.1000000000001,
+          "height": 50
+        },
+        "time": 81.31,
+        "words": 9,
+        "seconds": 2.35,
+        "floorSeconds": 2.4,
+        "measured": [
+          {
+            "time": 80.015,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 80.497,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 80.979,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 81.461,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 81.943,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 82.425,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 82.907,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 83.389,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 83.871,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 84.353,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 84.835,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"对需要定制的开发者，还提供了主题开发接口。\" (12 words) is on screen 3.01 s (±0.02 s), under its 3.07 s floor: hold it about 0.5 s + 0.3 s a word (4.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "对需要定制的开发者，还提供了主题开发接口。",
+        "selector": "#caption-25",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 561,
+          "y": 976.7,
+          "width": 798,
+          "height": 50
+        },
+        "time": 92.909,
+        "words": 12,
+        "seconds": 3.012,
+        "floorSeconds": 3.075,
+        "measured": [
+          {
+            "time": 91.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 92.065,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 92.547,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 93.029,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 93.511,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 93.993,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 94.475,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 94.957,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 95.439,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 95.921,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 96.403,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 96.885,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"你可以维护对应的变体与库存，让店铺的信息更容易整理。\" (15 words) is on screen 3.65 s (±0.02 s), under its 3.75 s floor: hold it about 0.5 s + 0.3 s a word (5.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "你可以维护对应的变体与库存，让店铺的信息更容易整理。",
+        "selector": "#caption-30",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 466,
+          "y": 976.7,
+          "width": 988,
+          "height": 50
+        },
+        "time": 111.316,
+        "words": 15,
+        "seconds": 3.645,
+        "floorSeconds": 3.75,
+        "measured": [
+          {
+            "time": 109.9,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 110.382,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 110.864,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 111.346,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 111.828,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 112.31,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 112.792,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 113.274,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 113.756,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 114.238,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 114.72,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 115.202,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 115.684,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 116.166,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"以及Stripe和PayPal的接入。\" (7 words) is on screen 1.69 s (±0.02 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "以及Stripe和PayPal的接入。",
+        "selector": "#caption-34",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 714.36,
+          "y": 976.7,
+          "width": 491.27999999999986,
+          "height": 50
+        },
+        "time": 127.192,
+        "words": 7,
+        "seconds": 1.687,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 125.806,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 126.288,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 126.77,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 127.252,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 127.734,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 128.216,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 128.698,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 129.18,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 129.662,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 130.145,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"交易里容易被忽略的，是正确性。\" (9 words) is on screen 2.08 s (±0.02 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.",
+        "text": "交易里容易被忽略的，是正确性。",
+        "selector": "#caption-37",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 675,
+          "y": 976.7,
+          "width": 570,
+          "height": 50
+        },
+        "time": 135.025,
+        "words": 9,
+        "seconds": 2.079,
+        "floorSeconds": 2.4,
+        "measured": [
+          {
+            "time": 134.001,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 134.483,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 134.965,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 135.447,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 135.929,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 136.411,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 136.893,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 137.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 137.857,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 138.339,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"和税费，并在下单时预占库存。\" (11 words) is on screen 2.29 s (±0.02 s), under its 2.85 s floor: hold it about 0.5 s + 0.3 s a word (3.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "和税费，并在下单时预占库存。",
+        "selector": "#caption-39",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 694,
+          "y": 976.7,
+          "width": 532,
+          "height": 50
+        },
+        "time": 141.412,
+        "words": 11,
+        "seconds": 2.29,
+        "floorSeconds": 2.85,
+        "measured": [
+          {
+            "time": 140.267,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 140.749,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 141.231,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 141.713,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 142.195,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 142.677,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 143.159,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 143.641,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 144.123,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 144.605,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 145.087,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"仍要用你自己的配置走通完整流程。\" (10 words) is on screen 2.41 s (±0.24 s), under its 2.63 s floor: hold it about 0.5 s + 0.3 s a word (3.50 s here) before it leaves or changes; see references/motion.md.",
+        "text": "仍要用你自己的配置走通完整流程。",
+        "selector": "#caption-42",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 656,
+          "y": 976.7,
+          "width": 608,
+          "height": 50
+        },
+        "time": 151.835,
+        "words": 10,
+        "seconds": 2.41,
+        "floorSeconds": 2.625,
+        "measured": [
+          {
+            "time": 150.389,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 150.871,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 151.353,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 151.835,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 152.317,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 152.799,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 153.281,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 153.763,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 154.245,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 154.727,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 155.209,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"以及退货怎么处理。\" (5 words) is on screen 0.96 s (±0.24 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "以及退货怎么处理。",
+        "selector": "#caption-44",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 789,
+          "y": 976.7,
+          "width": 342,
+          "height": 50
+        },
+        "time": 159.066,
+        "words": 5,
+        "seconds": 0.964,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 157.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 158.101,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 158.583,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 159.066,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 159.548,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 160.03,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 160.512,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 160.994,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"支持手动填写承运商和物流单号，\" (10 words) is on screen 2.41 s (±0.24 s), under its 2.63 s floor: hold it about 0.5 s + 0.3 s a word (3.50 s here) before it leaves or changes; see references/motion.md.",
+        "text": "支持手动填写承运商和物流单号，",
+        "selector": "#caption-46",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 675,
+          "y": 976.7,
+          "width": 570,
+          "height": 50
+        },
+        "time": 163.886,
+        "words": 10,
+        "seconds": 2.41,
+        "floorSeconds": 2.625,
+        "measured": [
+          {
+            "time": 162.44,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 162.922,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 163.404,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 163.886,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 164.368,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 164.85,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 165.332,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 165.814,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 166.296,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 166.778,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 167.26,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"也能处理商品级退货和可选的库存回补。\" (13 words) is on screen 2.89 s (±0.24 s), under its 3.30 s floor: hold it about 0.5 s + 0.3 s a word (4.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "也能处理商品级退货和可选的库存回补。",
+        "selector": "#caption-47",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 618,
+          "y": 976.7,
+          "width": 684,
+          "height": 50
+        },
+        "time": 166.296,
+        "words": 13,
+        "seconds": 2.892,
+        "floorSeconds": 3.3,
+        "measured": [
+          {
+            "time": 164.85,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 165.332,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 165.814,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 166.296,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 166.778,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 167.26,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 167.742,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 168.224,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 168.706,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 169.188,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 169.67,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 170.152,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"你可以更方便地做好商品页面的基础信息。\" (12 words) is on screen 2.89 s (±0.24 s), under its 3.07 s floor: hold it about 0.5 s + 0.3 s a word (4.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "你可以更方便地做好商品页面的基础信息。",
+        "selector": "#caption-52",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 599,
+          "y": 976.7,
+          "width": 722,
+          "height": 50
+        },
+        "time": 186.058,
+        "words": 12,
+        "seconds": 2.893,
+        "floorSeconds": 3.075,
+        "measured": [
+          {
+            "time": 184.612,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 185.094,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 185.576,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 186.058,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 186.54,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 187.022,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 187.504,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 187.987,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 188.469,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 188.951,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 189.433,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 189.915,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"第七个痛点，是每天重复录入和查询。\" (10 words) is on screen 2.41 s (±0.24 s), under its 2.63 s floor: hold it about 0.5 s + 0.3 s a word (3.50 s here) before it leaves or changes; see references/motion.md.",
+        "text": "第七个痛点，是每天重复录入和查询。",
+        "selector": "#caption-55",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 637,
+          "y": 976.7,
+          "width": 646,
+          "height": 50
+        },
+        "time": 195.217,
+        "words": 10,
+        "seconds": 2.41,
+        "floorSeconds": 2.625,
+        "measured": [
+          {
+            "time": 193.771,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 194.253,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 194.735,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 195.217,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 195.699,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 196.181,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 196.663,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 197.145,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 197.627,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 198.109,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 198.591,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"所以，它更适合想试水独立站的小商家、愿意自己部署的开发者，\" (18 words) is on screen 4.34 s (±0.24 s), under its 4.42 s floor: hold it about 0.5 s + 0.3 s a word (5.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "所以，它更适合想试水独立站的小商家、愿意自己部署的开发者，",
+        "selector": "#caption-60",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 409,
+          "y": 976.7,
+          "width": 1102,
+          "height": 50
+        },
+        "time": 215.461,
+        "words": 18,
+        "seconds": 4.339,
+        "floorSeconds": 4.425,
+        "measured": [
+          {
+            "time": 214.015,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 214.497,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 214.979,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 215.461,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 215.943,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 216.425,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 216.908,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 217.872,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 218.354,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 218.836,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 219.318,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 219.8,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 220.282,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 220.764,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"再阅读部署文档。你可以选择一键部署，\" (11 words) is on screen 2.41 s (±0.24 s), under its 2.85 s floor: hold it about 0.5 s + 0.3 s a word (3.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "再阅读部署文档。你可以选择一键部署，",
+        "selector": "#caption-71",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 618,
+          "y": 976.7,
+          "width": 684,
+          "height": 50
+        },
+        "time": 258.843,
+        "words": 11,
+        "seconds": 2.41,
+        "floorSeconds": 2.85,
+        "measured": [
+          {
+            "time": 257.397,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 257.879,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 258.361,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 258.843,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 259.325,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 259.807,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 260.289,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 260.771,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 261.253,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 261.735,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 262.217,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"让项目在自己的账户中创建基础资源，\" (10 words) is on screen 2.41 s (±0.24 s), under its 2.63 s floor: hold it about 0.5 s + 0.3 s a word (3.50 s here) before it leaves or changes; see references/motion.md.",
+        "text": "让项目在自己的账户中创建基础资源，",
+        "selector": "#caption-72",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 637,
+          "y": 976.7,
+          "width": 646,
+          "height": 50
+        },
+        "time": 261.735,
+        "words": 10,
+        "seconds": 2.41,
+        "floorSeconds": 2.625,
+        "measured": [
+          {
+            "time": 260.289,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 260.771,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 261.253,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 261.735,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 262.217,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 262.699,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 263.181,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 263.663,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 264.145,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 264.627,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 265.109,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"我开发CartBase，\" (3 words) is on screen 0.96 s (±0.24 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "我开发CartBase，",
+        "selector": "#caption-75",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 804.45,
+          "y": 976.7,
+          "width": 311.10000000000014,
+          "height": 50
+        },
+        "time": 273.303,
+        "words": 3,
+        "seconds": 0.964,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 271.857,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 272.339,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 272.821,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 273.303,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 273.785,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 274.267,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 274.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 275.232,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"是希望更多人不必在起步阶段就被成本和技术劝退。\" (15 words) is on screen 3.37 s (±0.24 s), under its 3.75 s floor: hold it about 0.5 s + 0.3 s a word (5.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "是希望更多人不必在起步阶段就被成本和技术劝退。",
+        "selector": "#caption-76",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 523,
+          "y": 976.7,
+          "width": 874,
+          "height": 50
+        },
+        "time": 274.75,
+        "words": 15,
+        "seconds": 3.375,
+        "floorSeconds": 3.75,
+        "measured": [
+          {
+            "time": 273.303,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 273.785,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 274.267,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 274.75,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 275.232,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 275.714,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 276.196,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 276.678,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 277.16,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 277.642,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 278.124,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 278.606,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 279.088,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"也欢迎把项目分享给正在需要的人。让更多好产品，\" (14 words) is on screen 3.37 s (±0.24 s), under its 3.53 s floor: hold it about 0.5 s + 0.3 s a word (4.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "也欢迎把项目分享给正在需要的人。让更多好产品，",
+        "selector": "#caption-78",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 523,
+          "y": 976.7,
+          "width": 874,
+          "height": 50
+        },
+        "time": 282.944,
+        "words": 14,
+        "seconds": 3.374,
+        "floorSeconds": 3.525,
+        "measured": [
+          {
+            "time": 281.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 281.98,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 282.462,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 282.944,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 283.426,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 283.908,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 284.39,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 284.872,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 285.354,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 285.836,
+            "opacity": 1,
+            "heightPx": 50
+          },
+          {
+            "time": 286.318,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 286.8,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 287.282,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.4819999999999993,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

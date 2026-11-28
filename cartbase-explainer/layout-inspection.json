@@ -1,0 +1,39 @@
+'hyperframes inspect' is deprecated and will be removed in a future release. Use 'hyperframes check' instead.
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (NVIDIA)" renderer="ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Ti (0x00002482) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+{
+  "schemaVersion": 1,
+  "duration": 288.728,
+  "samples": [
+    9.624,
+    28.873,
+    48.121,
+    67.37,
+    86.618,
+    105.867,
+    125.115,
+    144.364,
+    163.613,
+    182.861,
+    202.11,
+    221.358,
+    240.607,
+    259.855,
+    279.104
+  ],
+  "tolerance": 2,
+  "strict": false,
+  "collapseStatic": true,
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 0,
+  "infoCount": 0,
+  "issueCount": 0,
+  "totalIssueCount": 0,
+  "truncated": false,
+  "issues": [],
+  "_meta": {
+    "version": "0.9.101",
+    "updateAvailable": false,
+    "deprecated": true
+  }
+}

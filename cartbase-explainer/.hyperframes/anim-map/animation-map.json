@@ -1,0 +1,6837 @@
+{
+  "duration": 288.728,
+  "totalTweens": 401,
+  "tweens": [
+    {
+      "start": 0,
+      "end": 15.83,
+      "duration": 15.83,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 0.28,
+      "end": 0.28,
+      "duration": 0,
+      "targets": [
+        "caption-0"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 0.3,
+      "end": 1,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 0.43,
+      "end": 1.13,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 0.56,
+      "end": 1.26,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 0.69,
+      "end": 1.39,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 0.82,
+      "end": 1.52,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 0.95,
+      "end": 1.65,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 1.08,
+      "end": 1.78,
+      "duration": 0.7,
+      "targets": [
+        "hero-mark"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 1.21,
+      "end": 1.91,
+      "duration": 0.7,
+      "targets": [
+        "promise"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 1.34,
+      "end": 2.04,
+      "duration": 0.7,
+      "targets": [
+        "hero-tags"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 1.47,
+      "end": 2.17,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 2,
+      "end": 2.5,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 3.172,
+      "end": 3.172,
+      "duration": 0,
+      "targets": [
+        "caption-0"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 3.317,
+      "end": 3.317,
+      "duration": 0,
+      "targets": [
+        "caption-1"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 7.2766667,
+      "end": 7.7766667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 7.311,
+      "end": 7.311,
+      "duration": 0,
+      "targets": [
+        "caption-1"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 7.409,
+      "end": 7.409,
+      "duration": 0,
+      "targets": [
+        "caption-2"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 11.001,
+      "end": 11.001,
+      "duration": 0,
+      "targets": [
+        "caption-2"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 11.316,
+      "end": 11.316,
+      "duration": 0,
+      "targets": [
+        "caption-3"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 12.5533333,
+      "end": 13.0533333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 15.078,
+      "end": 15.078,
+      "duration": 0,
+      "targets": [
+        "caption-3"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 15.83,
+      "end": 16.43,
+      "duration": 0.6,
+      "targets": [
+        "scene-0"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 15.83,
+      "end": 16.43,
+      "duration": 0.6,
+      "targets": [
+        "scene-1"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 15.83,
+      "end": 35.566,
+      "duration": 19.736,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 16.11,
+      "end": 16.11,
+      "duration": 0,
+      "targets": [
+        "caption-4"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 16.13,
+      "end": 16.83,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 16.26,
+      "end": 16.96,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 16.39,
+      "end": 17.09,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 16.52,
+      "end": 17.22,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 16.65,
+      "end": 17.349999999999998,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 16.78,
+      "end": 17.48,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 16.91,
+      "end": 17.61,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 17.04,
+      "end": 17.74,
+      "duration": 0.7,
+      "targets": [
+        "cost-label"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 17.17,
+      "end": 17.87,
+      "duration": 0.7,
+      "targets": [
+        "big-number"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 17.3,
+      "end": 18,
+      "duration": 0.7,
+      "targets": [
+        "cost-foot"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 17.43,
+      "end": 18.13,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 17.83,
+      "end": 18.33,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 19.522,
+      "end": 19.522,
+      "duration": 0,
+      "targets": [
+        "caption-4"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 19.833,
+      "end": 19.833,
+      "duration": 0,
+      "targets": [
+        "caption-5"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 22.063,
+      "end": 22.063,
+      "duration": 0,
+      "targets": [
+        "caption-5"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 22.179,
+      "end": 22.179,
+      "duration": 0,
+      "targets": [
+        "caption-6"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 23.955,
+      "end": 23.955,
+      "duration": 0,
+      "targets": [
+        "caption-6"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 24.005,
+      "end": 24.005,
+      "duration": 0,
+      "targets": [
+        "caption-7"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 24.4086667,
+      "end": 24.9086667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 27.909,
+      "end": 27.909,
+      "duration": 0,
+      "targets": [
+        "caption-7"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 27.931,
+      "end": 27.931,
+      "duration": 0,
+      "targets": [
+        "caption-8"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 29.583,
+      "end": 29.583,
+      "duration": 0,
+      "targets": [
+        "caption-8"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 29.899,
+      "end": 29.899,
+      "duration": 0,
+      "targets": [
+        "caption-9"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 30.9873333,
+      "end": 31.4873333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 33.547,
+      "end": 33.547,
+      "duration": 0,
+      "targets": [
+        "caption-9"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 33.635,
+      "end": 33.635,
+      "duration": 0,
+      "targets": [
+        "caption-10"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 34.805,
+      "end": 34.805,
+      "duration": 0,
+      "targets": [
+        "caption-10"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 35.566,
+      "end": 36.166000000000004,
+      "duration": 0.6,
+      "targets": [
+        "scene-1"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 35.566,
+      "end": 36.166000000000004,
+      "duration": 0.6,
+      "targets": [
+        "scene-2"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 35.566,
+      "end": 56.991,
+      "duration": 21.425,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 35.847,
+      "end": 35.847,
+      "duration": 0,
+      "targets": [
+        "caption-11"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 35.866,
+      "end": 36.566,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 35.996,
+      "end": 36.696000000000005,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 36.126,
+      "end": 36.826,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 36.256,
+      "end": 36.956,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 36.386,
+      "end": 37.086000000000006,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 36.516,
+      "end": 37.216,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 36.646,
+      "end": 37.346000000000004,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 36.776,
+      "end": 37.476000000000006,
+      "duration": 0.7,
+      "targets": [
+        "arch-node"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 36.906,
+      "end": 37.606,
+      "duration": 0.7,
+      "targets": [
+        "arch-node"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 37.036,
+      "end": 37.736000000000004,
+      "duration": 0.7,
+      "targets": [
+        "arch-node"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 37.166,
+      "end": 37.866,
+      "duration": 0.7,
+      "targets": [
+        "diagram-foot"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 37.266,
+      "end": 37.966,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 37.566,
+      "end": 38.066,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 40.498,
+      "end": 40.498,
+      "duration": 0,
+      "targets": [
+        "caption-11"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 40.809,
+      "end": 40.809,
+      "duration": 0,
+      "targets": [
+        "caption-12"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 42.972,
+      "end": 42.972,
+      "duration": 0,
+      "targets": [
+        "caption-12"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 43.117,
+      "end": 43.117,
+      "duration": 0,
+      "targets": [
+        "caption-13"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 44.7076667,
+      "end": 45.2076667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 46.737,
+      "end": 46.737,
+      "duration": 0,
+      "targets": [
+        "caption-13"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 47.043,
+      "end": 47.043,
+      "duration": 0,
+      "targets": [
+        "caption-14"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 51.628,
+      "end": 51.628,
+      "duration": 0,
+      "targets": [
+        "caption-14"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 51.8493333,
+      "end": 52.3493333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 51.943,
+      "end": 51.943,
+      "duration": 0,
+      "targets": [
+        "caption-15"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 56.226,
+      "end": 56.226,
+      "duration": 0,
+      "targets": [
+        "caption-15"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 56.992,
+      "end": 57.592,
+      "duration": 0.6,
+      "targets": [
+        "scene-2"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 56.992,
+      "end": 57.592,
+      "duration": 0.6,
+      "targets": [
+        "scene-3"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 56.992,
+      "end": 76.97,
+      "duration": 19.978,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 57.272,
+      "end": 57.272,
+      "duration": 0,
+      "targets": [
+        "caption-16"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 57.292,
+      "end": 57.992000000000004,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 57.422,
+      "end": 58.122,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 57.552,
+      "end": 58.252,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 57.682,
+      "end": 58.382000000000005,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 57.812,
+      "end": 58.512,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 57.942,
+      "end": 58.642,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 58.072,
+      "end": 58.772000000000006,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 58.202,
+      "end": 58.902,
+      "duration": 0.7,
+      "targets": [
+        "owner-label"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 58.332,
+      "end": 59.032000000000004,
+      "duration": 0.7,
+      "targets": [
+        "owner-heading"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 58.462,
+      "end": 59.162000000000006,
+      "duration": 0.7,
+      "targets": [
+        "owner-pills"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 58.592,
+      "end": 59.292,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 58.992,
+      "end": 59.492,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 61.592,
+      "end": 61.592,
+      "duration": 0,
+      "targets": [
+        "caption-16"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 61.903,
+      "end": 61.903,
+      "duration": 0,
+      "targets": [
+        "caption-17"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 64.783,
+      "end": 64.783,
+      "duration": 0,
+      "targets": [
+        "caption-17"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 64.798,
+      "end": 64.798,
+      "duration": 0,
+      "targets": [
+        "caption-18"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 65.6513333,
+      "end": 66.1513333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 67.576,
+      "end": 67.576,
+      "duration": 0,
+      "targets": [
+        "caption-18"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 67.655,
+      "end": 67.655,
+      "duration": 0,
+      "targets": [
+        "caption-19"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 71.322,
+      "end": 71.322,
+      "duration": 0,
+      "targets": [
+        "caption-19"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 71.637,
+      "end": 71.637,
+      "duration": 0,
+      "targets": [
+        "caption-20"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 72.3106667,
+      "end": 72.8106667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 76.213,
+      "end": 76.213,
+      "duration": 0,
+      "targets": [
+        "caption-20"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 76.97,
+      "end": 77.57,
+      "duration": 0.6,
+      "targets": [
+        "scene-3"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 76.97,
+      "end": 77.57,
+      "duration": 0.6,
+      "targets": [
+        "scene-4"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 76.97,
+      "end": 96.666,
+      "duration": 19.696,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 77.25,
+      "end": 77.25,
+      "duration": 0,
+      "targets": [
+        "caption-21"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 77.27,
+      "end": 77.97,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 77.4,
+      "end": 78.10000000000001,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 77.53,
+      "end": 78.23,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 77.66,
+      "end": 78.36,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 77.79,
+      "end": 78.49000000000001,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 77.92,
+      "end": 78.62,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 77.97,
+      "end": 96.666,
+      "duration": 18.696,
+      "targets": [
+        "screen"
+      ],
+      "properties": [
+        "scale"
+      ]
+    },
+    {
+      "start": 78.05,
+      "end": 78.75,
+      "duration": 0.7,
+      "targets": [
+        "image-frame"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 78.18,
+      "end": 78.88000000000001,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 78.97,
+      "end": 79.47,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 80.974,
+      "end": 80.974,
+      "duration": 0,
+      "targets": [
+        "caption-21"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 81.285,
+      "end": 81.285,
+      "duration": 0,
+      "targets": [
+        "caption-22"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 83.609,
+      "end": 83.609,
+      "duration": 0,
+      "targets": [
+        "caption-22"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 83.688,
+      "end": 83.688,
+      "duration": 0,
+      "targets": [
+        "caption-23"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 85.5353333,
+      "end": 86.0353333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 87.753,
+      "end": 87.753,
+      "duration": 0,
+      "targets": [
+        "caption-23"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 87.86,
+      "end": 87.86,
+      "duration": 0,
+      "targets": [
+        "caption-24"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 92.1006667,
+      "end": 92.6006667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 92.587,
+      "end": 92.587,
+      "duration": 0,
+      "targets": [
+        "caption-24"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 92.893,
+      "end": 92.893,
+      "duration": 0,
+      "targets": [
+        "caption-25"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 95.898,
+      "end": 95.898,
+      "duration": 0,
+      "targets": [
+        "caption-25"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 96.666,
+      "end": 97.26599999999999,
+      "duration": 0.6,
+      "targets": [
+        "scene-4"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 96.666,
+      "end": 97.26599999999999,
+      "duration": 0.6,
+      "targets": [
+        "scene-5"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 96.666,
+      "end": 115.689,
+      "duration": 19.023,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 96.946,
+      "end": 96.946,
+      "duration": 0,
+      "targets": [
+        "caption-26"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 96.966,
+      "end": 97.666,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 97.096,
+      "end": 97.796,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 97.226,
+      "end": 97.926,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 97.356,
+      "end": 98.056,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 97.486,
+      "end": 98.186,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 97.616,
+      "end": 98.316,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 97.666,
+      "end": 115.689,
+      "duration": 18.023,
+      "targets": [
+        "screen"
+      ],
+      "properties": [
+        "scale"
+      ]
+    },
+    {
+      "start": 97.746,
+      "end": 98.446,
+      "duration": 0.7,
+      "targets": [
+        "image-frame"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 97.876,
+      "end": 98.57600000000001,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 98.666,
+      "end": 99.166,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 100.434,
+      "end": 100.434,
+      "duration": 0,
+      "targets": [
+        "caption-26"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 100.726,
+      "end": 100.726,
+      "duration": 0,
+      "targets": [
+        "caption-27"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 104.336,
+      "end": 104.336,
+      "duration": 0,
+      "targets": [
+        "caption-27"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 104.652,
+      "end": 104.652,
+      "duration": 0,
+      "targets": [
+        "caption-28"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 105.007,
+      "end": 105.507,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 106.843,
+      "end": 106.843,
+      "duration": 0,
+      "targets": [
+        "caption-28"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 106.95,
+      "end": 106.95,
+      "duration": 0,
+      "targets": [
+        "caption-29"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 111.148,
+      "end": 111.148,
+      "duration": 0,
+      "targets": [
+        "caption-29"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 111.274,
+      "end": 111.274,
+      "duration": 0,
+      "targets": [
+        "caption-30"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 111.348,
+      "end": 111.848,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 114.922,
+      "end": 114.922,
+      "duration": 0,
+      "targets": [
+        "caption-30"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 115.689,
+      "end": 116.28899999999999,
+      "duration": 0.6,
+      "targets": [
+        "scene-5"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 115.689,
+      "end": 116.28899999999999,
+      "duration": 0.6,
+      "targets": [
+        "scene-6"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 115.689,
+      "end": 134.712,
+      "duration": 19.023,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 115.969,
+      "end": 115.969,
+      "duration": 0,
+      "targets": [
+        "caption-31"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 115.989,
+      "end": 116.68900000000001,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 116.119,
+      "end": 116.819,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 116.249,
+      "end": 116.949,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 116.379,
+      "end": 117.07900000000001,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 116.509,
+      "end": 117.209,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 116.639,
+      "end": 117.339,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 116.689,
+      "end": 134.712,
+      "duration": 18.023,
+      "targets": [
+        "screen"
+      ],
+      "properties": [
+        "scale"
+      ]
+    },
+    {
+      "start": 116.769,
+      "end": 117.46900000000001,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 116.899,
+      "end": 117.599,
+      "duration": 0.7,
+      "targets": [
+        "image-frame"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 117.029,
+      "end": 117.729,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 117.689,
+      "end": 118.189,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 119.864,
+      "end": 119.864,
+      "duration": 0,
+      "targets": [
+        "caption-31"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 120.165,
+      "end": 120.165,
+      "duration": 0,
+      "targets": [
+        "caption-32"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 124.03,
+      "end": 124.53,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 124.088,
+      "end": 124.088,
+      "duration": 0,
+      "targets": [
+        "caption-32"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 124.147,
+      "end": 124.147,
+      "duration": 0,
+      "targets": [
+        "caption-33"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 127.068,
+      "end": 127.068,
+      "duration": 0,
+      "targets": [
+        "caption-33"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 127.137,
+      "end": 127.137,
+      "duration": 0,
+      "targets": [
+        "caption-34"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 128.846,
+      "end": 128.846,
+      "duration": 0,
+      "targets": [
+        "caption-34"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 129.161,
+      "end": 129.161,
+      "duration": 0,
+      "targets": [
+        "caption-35"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 130.371,
+      "end": 130.871,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 131.769,
+      "end": 131.769,
+      "duration": 0,
+      "targets": [
+        "caption-35"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 131.914,
+      "end": 131.914,
+      "duration": 0,
+      "targets": [
+        "caption-36"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 133.945,
+      "end": 133.945,
+      "duration": 0,
+      "targets": [
+        "caption-36"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 134.712,
+      "end": 135.31199999999998,
+      "duration": 0.6,
+      "targets": [
+        "scene-6"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 134.712,
+      "end": 135.31199999999998,
+      "duration": 0.6,
+      "targets": [
+        "scene-7"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 134.712,
+      "end": 154.569,
+      "duration": 19.857,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 134.992,
+      "end": 134.992,
+      "duration": 0,
+      "targets": [
+        "caption-37"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 135.012,
+      "end": 135.712,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 135.142,
+      "end": 135.84199999999998,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 135.272,
+      "end": 135.97199999999998,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 135.402,
+      "end": 136.10199999999998,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 135.532,
+      "end": 136.232,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 135.662,
+      "end": 136.362,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 135.792,
+      "end": 136.492,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 135.922,
+      "end": 136.62199999999999,
+      "duration": 0.7,
+      "targets": [
+        "transaction-step"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 136.052,
+      "end": 136.75199999999998,
+      "duration": 0.7,
+      "targets": [
+        "transaction-step"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 136.182,
+      "end": 136.88199999999998,
+      "duration": 0.7,
+      "targets": [
+        "transaction-step"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 136.312,
+      "end": 137.012,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 136.712,
+      "end": 137.212,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 137.089,
+      "end": 137.089,
+      "duration": 0,
+      "targets": [
+        "caption-37"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 137.4,
+      "end": 137.4,
+      "duration": 0,
+      "targets": [
+        "caption-38"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 141.377,
+      "end": 141.377,
+      "duration": 0,
+      "targets": [
+        "caption-38"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 141.392,
+      "end": 141.392,
+      "duration": 0,
+      "targets": [
+        "caption-39"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 143.331,
+      "end": 143.831,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 143.678,
+      "end": 143.678,
+      "duration": 0,
+      "targets": [
+        "caption-39"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 143.993,
+      "end": 143.993,
+      "duration": 0,
+      "targets": [
+        "caption-40"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 147.888,
+      "end": 147.888,
+      "duration": 0,
+      "targets": [
+        "caption-40"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 148.203,
+      "end": 148.203,
+      "duration": 0,
+      "targets": [
+        "caption-41"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 149.95,
+      "end": 150.45,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 151.464,
+      "end": 151.464,
+      "duration": 0,
+      "targets": [
+        "caption-41"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 151.543,
+      "end": 151.543,
+      "duration": 0,
+      "targets": [
+        "caption-42"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 153.801,
+      "end": 153.801,
+      "duration": 0,
+      "targets": [
+        "caption-42"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 154.569,
+      "end": 155.16899999999998,
+      "duration": 0.6,
+      "targets": [
+        "scene-7"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 154.569,
+      "end": 155.16899999999998,
+      "duration": 0.6,
+      "targets": [
+        "scene-8"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 154.569,
+      "end": 174.01899999999998,
+      "duration": 19.45,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 154.849,
+      "end": 154.849,
+      "duration": 0,
+      "targets": [
+        "caption-43"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 154.869,
+      "end": 155.569,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 154.999,
+      "end": 155.69899999999998,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 155.129,
+      "end": 155.82899999999998,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 155.259,
+      "end": 155.95899999999997,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 155.389,
+      "end": 156.089,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 155.519,
+      "end": 156.219,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 155.569,
+      "end": 174.01899999999998,
+      "duration": 18.45,
+      "targets": [
+        "screen"
+      ],
+      "properties": [
+        "scale"
+      ]
+    },
+    {
+      "start": 155.649,
+      "end": 156.349,
+      "duration": 0.7,
+      "targets": [
+        "image-frame"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 155.779,
+      "end": 156.47899999999998,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 156.569,
+      "end": 157.069,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 158.649,
+      "end": 158.649,
+      "duration": 0,
+      "targets": [
+        "caption-43"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 158.737,
+      "end": 158.737,
+      "duration": 0,
+      "targets": [
+        "caption-44"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 159.888,
+      "end": 159.888,
+      "duration": 0,
+      "targets": [
+        "caption-44"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 160.199,
+      "end": 160.199,
+      "duration": 0,
+      "targets": [
+        "caption-45"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 163.0523333,
+      "end": 163.5523333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 163.583,
+      "end": 163.583,
+      "duration": 0,
+      "targets": [
+        "caption-45"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 163.718,
+      "end": 163.718,
+      "duration": 0,
+      "targets": [
+        "caption-46"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 166.033,
+      "end": 166.033,
+      "duration": 0,
+      "targets": [
+        "caption-46"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 166.083,
+      "end": 166.083,
+      "duration": 0,
+      "targets": [
+        "caption-47"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 168.88,
+      "end": 168.88,
+      "duration": 0,
+      "targets": [
+        "caption-47"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 169.196,
+      "end": 169.196,
+      "duration": 0,
+      "targets": [
+        "caption-48"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 169.5356667,
+      "end": 170.0356667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 173.27,
+      "end": 173.27,
+      "duration": 0,
+      "targets": [
+        "caption-48"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 174.019,
+      "end": 174.619,
+      "duration": 0.6,
+      "targets": [
+        "scene-8"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 174.019,
+      "end": 174.619,
+      "duration": 0.6,
+      "targets": [
+        "scene-9"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 174.019,
+      "end": 194.67000000000002,
+      "duration": 20.651,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 174.299,
+      "end": 174.299,
+      "duration": 0,
+      "targets": [
+        "caption-49"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 174.319,
+      "end": 175.01899999999998,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 174.449,
+      "end": 175.149,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 174.579,
+      "end": 175.279,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 174.709,
+      "end": 175.409,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 174.839,
+      "end": 175.539,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 174.969,
+      "end": 175.66899999999998,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 175.019,
+      "end": 194.67000000000002,
+      "duration": 19.651,
+      "targets": [
+        "screen"
+      ],
+      "properties": [
+        "scale"
+      ]
+    },
+    {
+      "start": 175.099,
+      "end": 175.79899999999998,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 175.229,
+      "end": 175.929,
+      "duration": 0.7,
+      "targets": [
+        "image-frame"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 175.359,
+      "end": 176.059,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 176.019,
+      "end": 176.519,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 178.364,
+      "end": 178.364,
+      "duration": 0,
+      "targets": [
+        "caption-49"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 178.665,
+      "end": 178.665,
+      "duration": 0,
+      "targets": [
+        "caption-50"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 181.633,
+      "end": 181.633,
+      "duration": 0,
+      "targets": [
+        "caption-50"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 181.721,
+      "end": 181.721,
+      "duration": 0,
+      "targets": [
+        "caption-51"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 182.9026667,
+      "end": 183.4026667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 185.682,
+      "end": 185.682,
+      "duration": 0,
+      "targets": [
+        "caption-51"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 185.997,
+      "end": 185.997,
+      "duration": 0,
+      "targets": [
+        "caption-52"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 188.548,
+      "end": 188.548,
+      "duration": 0,
+      "targets": [
+        "caption-52"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 188.863,
+      "end": 188.863,
+      "duration": 0,
+      "targets": [
+        "caption-53"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 189.7863333,
+      "end": 190.2863333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 190.79,
+      "end": 190.79,
+      "duration": 0,
+      "targets": [
+        "caption-53"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 190.897,
+      "end": 190.897,
+      "duration": 0,
+      "targets": [
+        "caption-54"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 193.912,
+      "end": 193.912,
+      "duration": 0,
+      "targets": [
+        "caption-54"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 194.67,
+      "end": 195.26999999999998,
+      "duration": 0.6,
+      "targets": [
+        "scene-9"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 194.67,
+      "end": 195.26999999999998,
+      "duration": 0.6,
+      "targets": [
+        "scene-10"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 194.67,
+      "end": 214.773,
+      "duration": 20.103,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 194.951,
+      "end": 194.951,
+      "duration": 0,
+      "targets": [
+        "caption-55"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 194.97,
+      "end": 195.67,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 195.1,
+      "end": 195.79999999999998,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 195.23,
+      "end": 195.92999999999998,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 195.36,
+      "end": 196.06,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 195.49,
+      "end": 196.19,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 195.62,
+      "end": 196.32,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 195.75,
+      "end": 196.45,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 195.88,
+      "end": 196.57999999999998,
+      "duration": 0.7,
+      "targets": [
+        "terminal"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 196.01,
+      "end": 196.70999999999998,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 196.67,
+      "end": 197.17,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 197.568,
+      "end": 197.568,
+      "duration": 0,
+      "targets": [
+        "caption-55"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 197.879,
+      "end": 197.879,
+      "duration": 0,
+      "targets": [
+        "caption-56"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 201.508,
+      "end": 201.508,
+      "duration": 0,
+      "targets": [
+        "caption-56"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 201.606,
+      "end": 201.606,
+      "duration": 0,
+      "targets": [
+        "caption-57"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 203.371,
+      "end": 203.871,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 205.217,
+      "end": 205.217,
+      "duration": 0,
+      "targets": [
+        "caption-57"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 205.532,
+      "end": 205.532,
+      "duration": 0,
+      "targets": [
+        "caption-58"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 210.072,
+      "end": 210.572,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 210.316,
+      "end": 210.316,
+      "duration": 0,
+      "targets": [
+        "caption-58"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 210.631,
+      "end": 210.631,
+      "duration": 0,
+      "targets": [
+        "caption-59"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 214.015,
+      "end": 214.015,
+      "duration": 0,
+      "targets": [
+        "caption-59"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 214.773,
+      "end": 215.373,
+      "duration": 0.6,
+      "targets": [
+        "scene-10"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 214.773,
+      "end": 215.373,
+      "duration": 0.6,
+      "targets": [
+        "scene-11"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 214.773,
+      "end": 233.917,
+      "duration": 19.144,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 215.054,
+      "end": 215.054,
+      "duration": 0,
+      "targets": [
+        "caption-60"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 215.073,
+      "end": 215.773,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 215.203,
+      "end": 215.903,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 215.333,
+      "end": 216.033,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 215.463,
+      "end": 216.16299999999998,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 215.593,
+      "end": 216.29299999999998,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 215.723,
+      "end": 216.423,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 215.853,
+      "end": 216.553,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 215.983,
+      "end": 216.683,
+      "duration": 0.7,
+      "targets": [
+        "audience-line"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 216.113,
+      "end": 216.813,
+      "duration": 0.7,
+      "targets": [
+        "audience-line"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 216.243,
+      "end": 216.94299999999998,
+      "duration": 0.7,
+      "targets": [
+        "audience-line"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 216.373,
+      "end": 217.07299999999998,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 216.773,
+      "end": 217.273,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 219.478,
+      "end": 219.478,
+      "duration": 0,
+      "targets": [
+        "caption-60"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 219.524,
+      "end": 219.524,
+      "duration": 0,
+      "targets": [
+        "caption-61"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 221.498,
+      "end": 221.498,
+      "duration": 0,
+      "targets": [
+        "caption-61"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 221.794,
+      "end": 221.794,
+      "duration": 0,
+      "targets": [
+        "caption-62"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 223.1543333,
+      "end": 223.6543333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 224.8,
+      "end": 224.8,
+      "duration": 0,
+      "targets": [
+        "caption-62"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 224.926,
+      "end": 224.926,
+      "duration": 0,
+      "targets": [
+        "caption-63"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 228.12,
+      "end": 228.12,
+      "duration": 0,
+      "targets": [
+        "caption-63"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 228.426,
+      "end": 228.426,
+      "duration": 0,
+      "targets": [
+        "caption-64"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 229.5356667,
+      "end": 230.0356667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 233.181,
+      "end": 233.181,
+      "duration": 0,
+      "targets": [
+        "caption-64"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 233.917,
+      "end": 234.517,
+      "duration": 0.6,
+      "targets": [
+        "scene-11"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 233.917,
+      "end": 234.517,
+      "duration": 0.6,
+      "targets": [
+        "scene-12"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 233.917,
+      "end": 253.774,
+      "duration": 19.857,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 234.197,
+      "end": 234.197,
+      "duration": 0,
+      "targets": [
+        "caption-65"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 234.217,
+      "end": 234.917,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 234.347,
+      "end": 235.047,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 234.477,
+      "end": 235.177,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 234.607,
+      "end": 235.307,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 234.737,
+      "end": 235.43699999999998,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 234.867,
+      "end": 235.56699999999998,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 234.997,
+      "end": 235.697,
+      "duration": 0.7,
+      "targets": [
+        "note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 235.127,
+      "end": 235.827,
+      "duration": 0.7,
+      "targets": [
+        "version"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 235.257,
+      "end": 235.957,
+      "duration": 0.7,
+      "targets": [
+        "status-heading"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 235.387,
+      "end": 236.087,
+      "duration": 0.7,
+      "targets": [
+        "status-note"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 235.517,
+      "end": 236.21699999999998,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 235.917,
+      "end": 236.417,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 238.125,
+      "end": 238.125,
+      "duration": 0,
+      "targets": [
+        "caption-65"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 238.242,
+      "end": 238.242,
+      "duration": 0,
+      "targets": [
+        "caption-66"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 241.616,
+      "end": 241.616,
+      "duration": 0,
+      "targets": [
+        "caption-66"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 241.723,
+      "end": 241.723,
+      "duration": 0,
+      "targets": [
+        "caption-67"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 242.536,
+      "end": 243.036,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 244.643,
+      "end": 244.643,
+      "duration": 0,
+      "targets": [
+        "caption-67"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 244.732,
+      "end": 244.732,
+      "duration": 0,
+      "targets": [
+        "caption-68"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 249.155,
+      "end": 249.655,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 249.449,
+      "end": 249.449,
+      "duration": 0,
+      "targets": [
+        "caption-68"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 249.764,
+      "end": 249.764,
+      "duration": 0,
+      "targets": [
+        "caption-69"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 253.025,
+      "end": 253.025,
+      "duration": 0,
+      "targets": [
+        "caption-69"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 253.775,
+      "end": 254.375,
+      "duration": 0.6,
+      "targets": [
+        "scene-12"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 253.775,
+      "end": 254.375,
+      "duration": 0.6,
+      "targets": [
+        "scene-13"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 253.775,
+      "end": 272.818,
+      "duration": 19.043,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 254.055,
+      "end": 254.055,
+      "duration": 0,
+      "targets": [
+        "caption-70"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 254.075,
+      "end": 254.77499999999998,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 254.205,
+      "end": 254.905,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 254.335,
+      "end": 255.035,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 254.465,
+      "end": 255.165,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 254.595,
+      "end": 255.295,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 254.725,
+      "end": 255.42499999999998,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 254.855,
+      "end": 255.55499999999998,
+      "duration": 0.7,
+      "targets": [
+        "start-step"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 254.985,
+      "end": 255.685,
+      "duration": 0.7,
+      "targets": [
+        "start-step"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 255.115,
+      "end": 255.815,
+      "duration": 0.7,
+      "targets": [
+        "start-step"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 255.245,
+      "end": 255.945,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 255.775,
+      "end": 256.275,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 258.299,
+      "end": 258.299,
+      "duration": 0,
+      "targets": [
+        "caption-70"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 258.406,
+      "end": 258.406,
+      "duration": 0,
+      "targets": [
+        "caption-71"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 261.209,
+      "end": 261.209,
+      "duration": 0,
+      "targets": [
+        "caption-71"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 261.316,
+      "end": 261.316,
+      "duration": 0,
+      "targets": [
+        "caption-72"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 262.1226667,
+      "end": 262.6226667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 264.094,
+      "end": 264.094,
+      "duration": 0,
+      "targets": [
+        "caption-72"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 264.154,
+      "end": 264.154,
+      "duration": 0,
+      "targets": [
+        "caption-73"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 268.4703333,
+      "end": 268.9703333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 268.625,
+      "end": 268.625,
+      "duration": 0,
+      "targets": [
+        "caption-73"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 268.931,
+      "end": 268.931,
+      "duration": 0,
+      "targets": [
+        "caption-74"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 272.069,
+      "end": 272.069,
+      "duration": 0,
+      "targets": [
+        "caption-74"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 272.818,
+      "end": 273.418,
+      "duration": 0.6,
+      "targets": [
+        "scene-13"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 272.818,
+      "end": 273.418,
+      "duration": 0.6,
+      "targets": [
+        "scene-14"
+      ],
+      "properties": [
+        "opacity"
+      ]
+    },
+    {
+      "start": 272.818,
+      "end": 288.729,
+      "duration": 15.911,
+      "targets": [
+        "orb"
+      ],
+      "properties": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "start": 273.098,
+      "end": 273.098,
+      "duration": 0,
+      "targets": [
+        "caption-75"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 273.118,
+      "end": 273.818,
+      "duration": 0.7,
+      "targets": [
+        "topline"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 273.248,
+      "end": 273.948,
+      "duration": 0.7,
+      "targets": [
+        ""
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 273.378,
+      "end": 274.078,
+      "duration": 0.7,
+      "targets": [
+        "lead"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 273.508,
+      "end": 274.20799999999997,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 273.638,
+      "end": 274.33799999999997,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 273.768,
+      "end": 274.46799999999996,
+      "duration": 0.7,
+      "targets": [
+        "point"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 273.898,
+      "end": 274.598,
+      "duration": 0.7,
+      "targets": [
+        "hero-mark"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 274.028,
+      "end": 274.728,
+      "duration": 0.7,
+      "targets": [
+        "outro-invite"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 274.158,
+      "end": 274.858,
+      "duration": 0.7,
+      "targets": [
+        "repo"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 274.221,
+      "end": 274.221,
+      "duration": 0,
+      "targets": [
+        "caption-75"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 274.288,
+      "end": 274.988,
+      "duration": 0.7,
+      "targets": [
+        "scene-footer"
+      ],
+      "properties": [
+        "opacity",
+        "y",
+        "x",
+        "scale",
+        "runBackwards"
+      ]
+    },
+    {
+      "start": 274.328,
+      "end": 274.328,
+      "duration": 0,
+      "targets": [
+        "caption-76"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 274.818,
+      "end": 275.318,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 277.882,
+      "end": 277.882,
+      "duration": 0,
+      "targets": [
+        "caption-76"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 278.183,
+      "end": 278.183,
+      "duration": 0,
+      "targets": [
+        "caption-77"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 280.1216667,
+      "end": 280.6216667,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 282.134,
+      "end": 282.134,
+      "duration": 0,
+      "targets": [
+        "caption-77"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 282.44,
+      "end": 282.44,
+      "duration": 0,
+      "targets": [
+        "caption-78"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 285.4253333,
+      "end": 285.9253333,
+      "duration": 0.5,
+      "targets": [
+        "point-num"
+      ],
+      "properties": [
+        "backgroundColor",
+        "color"
+      ]
+    },
+    {
+      "start": 286.193,
+      "end": 286.193,
+      "duration": 0,
+      "targets": [
+        "caption-78"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 286.252,
+      "end": 286.252,
+      "duration": 0,
+      "targets": [
+        "caption-79"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    },
+    {
+      "start": 287.99,
+      "end": 287.99,
+      "duration": 0,
+      "targets": [
+        "caption-79"
+      ],
+      "properties": [
+        "opacity",
+        "repeat"
+      ]
+    }
+  ],
+  "sceneSnapshots": [
+    {
+      "time": 7.915,
+      "chapter": "从一个问题开始",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "从一个问题开始CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 285.4375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "CartBase · 为小生意多留一种选择",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 485.0625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01免费开源的电商系统",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 566.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02部署在自己的 Cloudflare 账户",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 635.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03从商品到订单的完整起点",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 704.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "CartBase",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 293.703125,
+            "w": 1024,
+            "h": 142
+          }
+        },
+        {
+          "text": "从一个好产品，到一家自己的店。",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 489.703125,
+            "w": 1024,
+            "h": 171.59375
+          }
+        },
+        {
+          "text": "开源 · 轻量 · 自主掌握",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 707.296875,
+            "w": 1024,
+            "h": 37
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。01 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 25.698,
+      "chapter": "01 · 起步成本",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "01 · 起步成本CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "还没验证需求，就先交月费？",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 251.140625,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "先把小生意跑起来，再随需求投入",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 450.765625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01软件采用 MIT 开源许可",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 532.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02CartBase 不收平台订阅费",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 601.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03在云资源免费额度内起步",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 670.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "域名、支付渠道、邮件及超额资源等成本仍需自行承担。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 753.265625,
+            "w": 600,
+            "h": 33.59375
+          }
+        },
+        {
+          "text": "CartBase 平台订阅费",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 275.203125,
+            "w": 1024,
+            "h": 41
+          }
+        },
+        {
+          "text": "¥0",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 340.203125,
+            "w": 1024,
+            "h": 300
+          }
+        },
+        {
+          "text": "软件免费开源云资源在免费额度内可起步",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 664.203125,
+            "w": 1024,
+            "h": 98.59375
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。02 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 46.2785,
+      "chapter": "02 · 维护负担",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "02 · 维护负担CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "想卖商品，却先学运维？",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 234.34375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "把基础设施简化为一套托管组合",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 433.96875,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01Worker：运行商店逻辑",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 515.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02D1：托管商品与订单数据",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 584.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03R2：按需存放商品图片",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 653.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "无需维护 VPS；应用更新、权限、数据导出与恢复安排仍需负责。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 736.46875,
+            "w": 600,
+            "h": 67.1875
+          }
+        },
+        {
+          "text": "01Worker商店逻辑",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 340,
+            "w": 329.328125,
+            "h": 270
+          }
+        },
+        {
+          "text": "02D1商品与订单",
+          "opacity": 1,
+          "bounds": {
+            "x": 1135.328125,
+            "y": 340,
+            "w": 329.34375,
+            "h": 270
+          }
+        },
+        {
+          "text": "03R2 · 可选商品图片",
+          "opacity": 1,
+          "bounds": {
+            "x": 1482.671875,
+            "y": 340,
+            "w": 329.328125,
+            "h": 270
+          }
+        },
+        {
+          "text": "你的 Cloudflare 账户",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 634,
+            "w": 1024,
+            "h": 64
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。03 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 66.981,
+      "chapter": "03 · 数据控制",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "03 · 数据控制CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "自己的店，也该自己掌握。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 251.140625,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "独立部署到你自己的账户",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 450.765625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01代码：可阅读、修改和扩展",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 532.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02数据：存放在自己的云账户",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 601.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03域名：按自己的品牌配置",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 670.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "仍依赖 Cloudflare 的运行环境；跨平台迁移需要适配。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 753.265625,
+            "w": 600,
+            "h": 33.59375
+          }
+        },
+        {
+          "text": "YOUR STORE",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 304,
+            "w": 1024,
+            "h": 31
+          }
+        },
+        {
+          "text": "你的品牌你的选择",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 359,
+            "w": 1024,
+            "h": 260
+          }
+        },
+        {
+          "text": "代码数据域名",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 667,
+            "w": 1024,
+            "h": 67
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。04 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 86.818,
+      "chapter": "04 · 店铺装修",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "04 · 店铺装修CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "想做自己的风格，不必从零写。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 285.4375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "8 套内置主题 + 可视化页面编辑",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 485.0625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01调整模块与页面内容",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 566.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02保存草稿、预览再发布",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 635.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03支持历史版本恢复",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 704.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "CartBase · 真实界面截图 / 演示数据",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 184,
+            "w": 1024,
+            "h": 670
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。05 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 106.1775,
+      "chapter": "05 · 商品管理",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "05 · 商品管理CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "商品不只是一张图和一个价格。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 285.4375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "让商品资料和库存集中管理",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 485.0625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01商品、分类与规格变体",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 566.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02商品图片上传与排序",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 635.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03价格、状态与库存管理",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 704.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "CartBase · 真实界面截图 / 演示数据",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 184,
+            "w": 1024,
+            "h": 670
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。06 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 125.20049999999999,
+      "chapter": "06 · 完成交易",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "06 · 完成交易CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "有展示页，还需要能成交。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 234.34375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "从浏览商品，走到提交订单",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 433.96875,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01商品浏览 → 购物车",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 515.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02收货地址 → 运费与税费",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 584.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03支付流程 → 订单管理",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 653.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "人工支付、Stripe Checkout、PayPal Orders v2；需自",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 736.46875,
+            "w": 600,
+            "h": 67.1875
+          }
+        },
+        {
+          "text": "CartBase · 真实界面截图 / 演示数据",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 184,
+            "w": 1024,
+            "h": 670
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。07 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 144.64049999999997,
+      "chapter": "交易细节",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "交易细节CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "结账时，重新核对关键数据。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 234.34375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "把容易出错的环节放在服务端处理",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 433.96875,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01重新校验价格、库存与优惠",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 515.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02下单时预占库存",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 584.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03校验支付通知，处理重复回调",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 653.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "设计与测试提供基础保障；上线前仍需验证自己的配置与完整交易链路。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 736.46875,
+            "w": 600,
+            "h": 67.1875
+          }
+        },
+        {
+          "text": "1核对订单价格 / 库存 / 优惠",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 268,
+            "w": 1024,
+            "h": 150
+          }
+        },
+        {
+          "text": "2预占库存避免库存不足仍下单",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 444,
+            "w": 1024,
+            "h": 150
+          }
+        },
+        {
+          "text": "3校验付款签名 / 金额 / 币种",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 620,
+            "w": 1024,
+            "h": 150
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。08 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 164.29399999999998,
+      "chapter": "07 · 日常履约",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "07 · 日常履约CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "接到订单后，事情还没结束。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 285.4375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "把售后的处理路径也考虑进去",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 485.0625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01查看付款与履约状态",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 566.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02录入承运商和物流单号",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 635.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03处理商品退货与库存回补",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 704.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "CartBase · 真实界面截图 / 演示数据",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 184,
+            "w": 1024,
+            "h": 670
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。09 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 184.3445,
+      "chapter": "08 · 搜索展示",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "08 · 搜索展示CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "让商品内容，更容易被读懂。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 251.140625,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "服务端渲染 + 内置 SEO 基础",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 450.765625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01商品正文直接输出 HTML",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 532.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02站点地图与规范网址",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 601.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03商品结构化数据与分享卡片",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 670.265625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "改善可读取与展示的基础条件，不保证排名、流量或成交。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 753.265625,
+            "w": 600,
+            "h": 33.59375
+          }
+        },
+        {
+          "text": "CartBase · 真实界面截图 / 演示数据",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 184,
+            "w": 1024,
+            "h": 670
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。10 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 204.7215,
+      "chapter": "09 · 重复操作",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "09 · 重复操作CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "能交给工具的，不必反复点。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 234.34375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "为脚本和 AI 助手提供管理 CLI",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 433.96875,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01查询商品与订单",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 515.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02准备商品、页面和优惠内容",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 584.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03限定 API Key 权限，写入前先预演",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 653.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "需要配置授权；命令具备操作能力，不代表自动生成内容或自主运营。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 736.46875,
+            "w": 600,
+            "h": 67.1875
+          }
+        },
+        {
+          "text": "CartBase CLI 已授权的管理操作$ pnpm cartbase  pr",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 271.546875,
+            "w": 1024,
+            "h": 494.90625
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。11 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 224.345,
+      "chapter": "选择之前",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "选择之前CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "什么样的你，会更适合？",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 234.34375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "从小规模、可管理的需求开始",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 433.96875,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01想试水独立站的小商家",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 515.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02愿意自己部署的独立开发者",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 584.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03需要定制交付的小团队",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 653.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "大型复杂业务、完全托管需求、更多本地支付与物流集成，需要另行评估。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 736.46875,
+            "w": 600,
+            "h": 67.1875
+          }
+        },
+        {
+          "text": "01小商家先验证一门小生意",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 250.5,
+            "w": 1024,
+            "h": 163
+          }
+        },
+        {
+          "text": "02开发者用熟悉的方式掌握自己的店",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 437.5,
+            "w": 1024,
+            "h": 163
+          }
+        },
+        {
+          "text": "03小团队根据项目需要定制与交付",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 624.5,
+            "w": 1024,
+            "h": 163
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。12 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 243.84550000000002,
+      "chapter": "当前状态",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "当前状态CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "把已完成与待验证，都讲清楚。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 234.34375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "v0.5.2 · 持续完善中的开源项目",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 433.96875,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01Stripe Sandbox：仓库记录已验证",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 515.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02PayPal Sandbox：仍待补充验证",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 584.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03真实邮件发送：仍待接入验证",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 653.46875,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "当前没有公共插件市场；免费额度共享且有限，以云平台规则为准。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 736.46875,
+            "w": 600,
+            "h": 67.1875
+          }
+        },
+        {
+          "text": "v0.5.2",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 283.40625,
+            "w": 1024,
+            "h": 125
+          }
+        },
+        {
+          "text": "持续完善开放反馈",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 432.40625,
+            "w": 1024,
+            "h": 239.1875
+          }
+        },
+        {
+          "text": "功能可用 · 尚未宣称 1.0",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 717.59375,
+            "w": 1024,
+            "h": 37
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。13 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 263.2965,
+      "chapter": "开始使用",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "开始使用CartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "先看看，再把自己的店搭起来。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 285.4375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "体验 Demo → 阅读文档 → 部署到自己的账户",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 485.0625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01仓库首页：在线 Demo 与文档入口",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 566.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02Deploy to Cloudflare：创建基础资源",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 635.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03初始化管理员，再配置商品与支付",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 704.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "1体验 Demo先看看顾客眼中的商店",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 279,
+            "w": 1024,
+            "h": 144
+          }
+        },
+        {
+          "text": "2阅读部署文档了解配置与当前边界",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 447,
+            "w": 1024,
+            "h": 144
+          }
+        },
+        {
+          "text": "3部署与验证配置自己的商品和支付",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 615,
+            "w": 1024,
+            "h": 144
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。14 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    },
+    {
+      "time": 280.77349999999996,
+      "chapter": "CartBase",
+      "sceneOpacity": 1,
+      "items": [
+        {
+          "text": "CartBaseCartBase / 项目讲解",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 55,
+            "w": 1744,
+            "h": 53
+          }
+        },
+        {
+          "text": "让更多好产品，有自己的小店。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 285.4375,
+            "w": 615,
+            "h": 176.625
+          }
+        },
+        {
+          "text": "把更多时间，留给商品和顾客。",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 485.0625,
+            "w": 615,
+            "h": 40.5
+          }
+        },
+        {
+          "text": "01体验、使用、提问题",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 566.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "02帮助完善文档与代码",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 635.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "03分享给正需要它的人",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 704.5625,
+            "w": 615,
+            "h": 48
+          }
+        },
+        {
+          "text": "CartBase",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 289.40625,
+            "w": 1024,
+            "h": 142
+          }
+        },
+        {
+          "text": "一份开源代码多一种开始的可能。",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 485.40625,
+            "w": 1024,
+            "h": 163.1875
+          }
+        },
+        {
+          "text": "github.com/shuo-huge/cartbase",
+          "opacity": 1,
+          "bounds": {
+            "x": 788,
+            "y": 696.59375,
+            "w": 457.296875,
+            "h": 52
+          }
+        },
+        {
+          "text": "让开店的第一步，轻一点。15 / 15",
+          "opacity": 1,
+          "bounds": {
+            "x": 88,
+            "y": 930,
+            "w": 1744,
+            "h": 26
+          }
+        }
+      ],
+      "visibleCaptions": 1
+    }
+  ],
+  "flags": [],
+  "notes": [
+    "Scene crossfades intentionally overlap during the 0.6 second transition.",
+    "UI image zoom deliberately clips within its frame.",
+    "Narration holds are intentional. Caption timing follows Chinese speech word boundaries."
+  ]
+}

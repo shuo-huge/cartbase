@@ -1,0 +1,10 @@
+项目版本：0.5.2。视频为基于仓库现状的中文产品讲解，并非实时屏幕录制。
+品牌：brand/icon.svg 的米白、森林绿与金色。界面来自 docs/images，使用演示数据。
+功能依据：README.zh-CN.md、apps/cli capabilities、docs/ARCHITECTURE.md、apps/worker/src 与 themes。
+已知边界：README.zh-CN.md「项目状态」；不声称 PayPal 与邮件生产验证完成。
+云资源口径：免费额度有限且账户共享；不承诺免费容量或订单数。
+官方参考（2026-11-27 核对）：https://developers.cloudflare.com/workers/platform/limits/
+https://www.cloudflare.com/plans/developer-platform/
+https://developers.cloudflare.com/billing/understand/usage-based-billing/
+配音：Microsoft Edge TTS，zh-CN-XiaoxiaoNeural，+12% 语速；字幕依据音频词边界时间生成。
+未加入背景音乐，确保长篇功能讲解清晰。

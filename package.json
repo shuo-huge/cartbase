@@ -39,7 +39,8 @@
     "docs:deploy": "pnpm run docs:build && wrangler deploy --config wrangler.docs.jsonc",
     "icons": "node scripts/generate-icons.mjs",
     "typecheck": "tsc --noEmit",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "theme:previews": "node scripts/generate-theme-previews.mjs && node scripts/generate-theme-atlas.mjs"
   },
   "devDependencies": {
     "@cartbase/core": "workspace:*",

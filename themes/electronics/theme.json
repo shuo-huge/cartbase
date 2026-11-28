@@ -2,7 +2,7 @@
   "id": "electronics",
   "name": "Electronics",
   "version": "1.1.0",
-  "previewImage": "/static/themes/theme-previews-atlas.webp",
+  "previewImage": "/static/themes/previews/electronics.webp",
   "description": "Modern technology storefront with a deep charcoal interface, precise product presentation, cyan accents and compact mobile shopping controls.",
   "supportedPages": [
     "home",

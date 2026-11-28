@@ -2,8 +2,8 @@
 /**
  * Regenerates the 4x2 theme preview atlas.
  *
- * Prefers real storefront screenshots captured by `pnpm screenshots` in
- * test-results/theme-previews/ and falls back to the committed theme SVGs.
+ * Uses only committed screenshots from `pnpm theme:previews`.
+ * Never falls back to schematic SVG artwork.
  *
  * Usage: pnpm theme:atlas
  */
@@ -13,7 +13,7 @@ import { chromium } from "@playwright/test";
 
 const root = path.resolve(import.meta.dirname, "..");
 const themeDir = path.join(root, "apps", "storefront", "public", "themes");
-const photoDir = path.join(root, "test-results", "theme-previews");
+const photoDir = path.join(themeDir, "previews");
 const output = path.join(themeDir, "theme-previews-atlas.webp");
 const themes = [
   "default",
@@ -27,33 +27,21 @@ const themes = [
 ];
 
 for (const theme of themes) {
-  const photo = path.join(photoDir, `${theme}.jpg`);
-  const svg = path.join(themeDir, `${theme}.svg`);
-  if (!fs.existsSync(photo) && !fs.existsSync(svg)) {
-    console.error(`Missing theme preview for ${theme}: ${photo} or ${svg}`);
-    process.exit(1);
+  if (!fs.existsSync(path.join(photoDir, theme + ".webp"))) {
+    throw new Error("Missing captured preview: " + theme + ". Run pnpm theme:previews first.");
   }
 }
-
-const cells = themes
-  .map((theme) => {
-    const photo = path.join(photoDir, `${theme}.jpg`);
-    if (fs.existsSync(photo)) {
-      const data = fs.readFileSync(photo).toString("base64");
-      return `<div class="cell"><img class="photo" src="data:image/jpeg;base64,${data}" alt=""></div>`;
-    }
-    const svg = fs.readFileSync(path.join(themeDir, `${theme}.svg`));
-    const data = svg.toString("base64");
-    return `<div class="cell"><img class="art" src="data:image/svg+xml;base64,${data}" alt=""></div>`;
-  })
-  .join("");
+const cells = themes.map(theme => {
+  const data = fs.readFileSync(path.join(photoDir, theme + ".webp")).toString("base64");
+  return '<div class="cell"><img src="data:image/webp;base64,' + data + '" alt=""></div>';
+}).join("");
 
 const html = `<!doctype html>
 <html><head><meta charset="utf-8"><style>
   html, body { margin: 0; padding: 0; width: 1920px; height: 720px; background: #fff; }
   .grid { display: grid; grid-template-columns: repeat(4, 480px); grid-template-rows: repeat(2, 360px); }
   .cell { width: 480px; height: 360px; overflow: hidden; background: #f7f5f1; }
-  .cell img { display: block; width: 480px; height: 360px; object-fit: cover; }
+  .cell img { display: block; width: 480px; height: auto; }
 </style></head><body><div class="grid">${cells}</div></body></html>`;
 
 const browser = await chromium.launch();

@@ -4,7 +4,7 @@ const manifest: ThemeManifest = {
   id: "single-product",
   name: "Single Product",
   version: "1.1.0",
-  previewImage: "/static/themes/theme-previews-atlas.webp",
+  previewImage: "/static/themes/previews/single-product.webp",
   description: "Conversion-focused single-product storefront with a bold campaign hero, focused product story, persistent mobile purchase action and clear trust-building sections.",
   supportedPages: ["home", "product", "collection", "search", "cart", "checkout", "page", "404"],
   supportedBlocks: ["announcement-bar", "hero", "image-banner", "product-grid", "featured-collection", "category-grid", "image-with-text", "rich-text", "video-embed", "testimonials", "faq", "trust-badges", "logo-list", "spacer", "divider", "newsletter", "custom-html"],
@@ -74,13 +74,24 @@ body { background: #fff; }
   .tk-pdp--stacked .tk-pdp-info { max-width: none; }
 }
 
+/* Give the flagship product equal space alongside its story. */
+.tk-hero--split { background: #f5f5f3; min-height: 640px; }
+.tk-hero--split h1 { font-size: clamp(3rem, 6vw, 6rem); max-width: 10ch; letter-spacing: -.055em; }
+.tk-hero--split .tk-hero-copy { padding: clamp(32px, 6vw, 88px); }
+.tk-hero--split .tk-hero-media img { object-fit: cover; }
+@media (max-width: 760px) {
+  .tk-hero--split { min-height: auto; }
+  .tk-hero--split .tk-hero-media { min-height: 0; aspect-ratio: 1; }
+  .tk-hero--split .tk-hero-copy { padding: 36px 24px; }
+}
+
 `;
 
 export const theme = createTheme({
   manifest,
   css,
   header: "minimal",
-  hero: "minimal",
+  hero: "split",
   card: "minimal",
   columns: 2,
   productLayout: "stacked",

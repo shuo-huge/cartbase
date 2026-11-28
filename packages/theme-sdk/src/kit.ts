@@ -146,7 +146,8 @@ p { margin: 0 0 1em; }
 .tk-hero--offset .tk-hero-media img { width: 100%; height: 100%; object-fit: cover; }
 .tk-hero--offset .tk-hero-copy { position: relative; z-index: 2; max-width: 520px; margin: clamp(40px, 8vw, 120px); background: var(--tk-bg); padding: clamp(28px, 5vw, 56px); }
 .tk-hero--split .tk-hero-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(36px, 6vw, 90px); }
-.tk-hero--split .tk-hero-media { min-height: 420px; background: linear-gradient(135deg, var(--tk-surface), var(--tk-border)); }
+.tk-hero--split .tk-hero-media { position: relative; min-width: 0; min-height: 420px; background: linear-gradient(135deg, var(--tk-surface), var(--tk-border)); }
+.tk-hero--split .tk-hero-media img { position: absolute; inset: 0; }
 .tk-hero--split .tk-hero-media img, .tk-hero--stacked .tk-hero-media img { width: 100%; height: 100%; object-fit: cover; }
 .tk-hero--minimal { padding: clamp(70px, 12vw, 170px) 0; text-align: center; border-bottom: 1px solid var(--tk-border); }
 .tk-hero--minimal h1 { font-size: clamp(2.8rem, 8vw, 6.5rem); }

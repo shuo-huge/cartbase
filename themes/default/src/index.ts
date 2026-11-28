@@ -27,7 +27,7 @@ export const manifest = {
   id: "default",
   name: "Default",
   version: "1.1.0",
-  previewImage: "/static/themes/theme-previews-atlas.webp",
+  previewImage: "/static/themes/previews/default.webp",
   description: "Premium everyday storefront with refined typography, balanced whitespace, polished product presentation and a mobile-first shopping experience.",
   supportedPages: ["home", "product", "collection", "search", "cart", "checkout", "page", "404"],
   supportedBlocks: [

@@ -122,18 +122,17 @@ export function ThemesPage() {
         <Modal title={`${previewing.name} · Storefront preview`} onClose={() => setPreviewing(null)} wide>
           <div class="theme-preview-modal">
             {previewing.preview_image ? (
-              <div
-                class={`theme-preview-art theme-preview-art--${previewing.id} theme-preview-art--large`}
-                style={{ backgroundImage: `url("${previewing.preview_image}")` }}
-                role="img"
-                aria-label={`Full ${previewing.name} storefront homepage preview`}
+              <img
+                class="theme-preview-art--large"
+                src={previewing.preview_image}
+                alt={`Full ${previewing.name} storefront homepage preview`}
               />
             ) : (
               <p class="muted">No preview image is available for this theme yet.</p>
             )}
           </div>
           <p class="muted small theme-preview-caption">
-            Preview uses the bundled demo catalog. Your live storefront will use your own branding, products, prices and store settings.
+            Captured from the actual theme with a sample brand, catalog and photography. Your storefront uses your own content and settings.
           </p>
         </Modal>
       )}

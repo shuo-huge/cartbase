@@ -4,7 +4,7 @@ const manifest: ThemeManifest = {
   id: "fashion",
   name: "Fashion",
   version: "1.1.0",
-  previewImage: "/static/themes/theme-previews-atlas.webp",
+  previewImage: "/static/themes/previews/fashion.webp",
   description: "Editorial fashion storefront with oversized typography, full-bleed campaign imagery, refined product grids and a mobile-first shopping flow.",
   supportedPages: ["home", "product", "collection", "search", "cart", "checkout", "page", "404"],
   supportedBlocks: ["announcement-bar", "hero", "image-banner", "product-grid", "featured-collection", "category-grid", "image-with-text", "rich-text", "video-embed", "testimonials", "faq", "trust-badges", "logo-list", "spacer", "divider", "newsletter", "custom-html"],
@@ -70,6 +70,8 @@ const css = `
   .tk-hero--offset { min-height: auto; }
   .tk-hero--offset .tk-hero-copy { box-shadow: 6px 6px 0 rgba(23,19,15,.06); }
   .tk-section-heading { align-items: flex-start; }
+  .tk-section-heading { flex-direction: column; gap: 10px; }
+  .tk-section-heading h2 { overflow-wrap: normal; }
   .tk-footer { padding-top: 36px; }
 }
 

@@ -4,7 +4,7 @@ const manifest: ThemeManifest = {
   id: "jewelry",
   name: "Jewelry",
   version: "1.1.0",
-  previewImage: "/static/themes/theme-previews-atlas.webp",
+  previewImage: "/static/themes/previews/jewelry.webp",
   description: "Quiet luxury jewelry storefront with ivory surfaces, gold details, elegant typography and a refined mobile browsing experience.",
   supportedPages: ["home", "product", "collection", "search", "cart", "checkout", "page", "404"],
   supportedBlocks: ["announcement-bar", "hero", "image-banner", "product-grid", "featured-collection", "category-grid", "image-with-text", "rich-text", "video-embed", "testimonials", "faq", "trust-badges", "logo-list", "spacer", "divider", "newsletter", "custom-html"],
@@ -40,6 +40,7 @@ const css = `
 .tk-card-title { font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; }
 .tk-card-price { color: #a5844e; letter-spacing: .06em; }
 .tk-btn { background: #1c1a17; border-color: #1c1a17; letter-spacing: .2em; font-size: .68rem; }
+.tk-btn--light { background: #fbf9f4; border-color: #fbf9f4; color: #1c1a17; }
 .tk-btn--ghost { background: transparent; color: #1c1a17; border-color: #a5844e; }
 .tk-category-card { border-color: #e7dfd1; background: #fffdf8; }
 .tk-category-card h3 { letter-spacing: .14em; text-transform: uppercase; font-size: .9rem; }
